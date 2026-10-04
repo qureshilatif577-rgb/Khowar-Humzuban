@@ -1,4 +1,4 @@
-import Heritage from "./heritage";
+import Heritage from "./Heritage";
 import { useEffect, useRef, useState } from "react";
 import "./App.css";
 
