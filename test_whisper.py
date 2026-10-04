@@ -1,0 +1,11 @@
+from services.transliteration import transliterate
+
+text = input("Paste Khowar text in Arabic script: ")
+
+result = transliterate(text)
+
+print("\nRoman output:")
+print(result["text"])
+
+print("\nCharacters without a mapping:")
+print(result["unknown_characters"])

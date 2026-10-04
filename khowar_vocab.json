@@ -1,0 +1,1488 @@
+[
+  {
+    "khowar": "Teshto",
+    "english": "Onion",
+    "example_khowar": "zaho Teshto ko"
+  },
+  {
+    "khowar": "Tawan",
+    "english": "Extortion",
+    "example_khowar": "Tawana qulf dti sher"
+  },
+  {
+    "khowar": "wam",
+    "english": "Debt",
+    "example_khowar": "ma waman maty dtt"
+  },
+  {
+    "khowar": "Yor",
+    "english": "Sun",
+    "example_khowar": "Yor turtai"
+  },
+  {
+    "khowar": "xaw",
+    "english": "Son",
+    "example_khowar": "ma xaw lot hoi"
+  },
+  {
+    "khowar": "Zogh",
+    "english": "Yak",
+    "example_khowar": "Zogho poshur sher"
+  },
+  {
+    "khowar": "Zom",
+    "english": "Mountain",
+    "example_khowar": "Zoma bi alatm"
+  },
+  {
+    "khowar": "reni",
+    "english": "Dog",
+    "example_khowar": "reni mat waqiran"
+  },
+  {
+    "khowar": "hosik",
+    "english": "laugh",
+    "example_khowar": "kos sora hoselik no"
+  },
+  {
+    "khowar": "Yudur",
+    "english": "Clear sky",
+    "example_khowar": "hanun mosim yudur sher"
+  },
+  {
+    "khowar": "Yomun",
+    "english": "winter",
+    "example_khowar": "Yomuno ambokh dar hajat"
+  },
+  {
+    "khowar": "Yoz",
+    "english": "ice",
+    "example_khowar": "Yoza oshupitam"
+  },
+  {
+    "khowar": "Hon",
+    "english": "Flood",
+    "example_khowar": "hon geti saro avai"
+  },
+  {
+    "khowar": "weshki",
+    "english": "toward",
+    "example_khowar": "duro weshki biman"
+  },
+  {
+    "khowar": "Niveshik",
+    "english": "write",
+    "example_khowar": "awa article niveshiman"
+  },
+  {
+    "khowar": "namuti",
+    "english": "barefoot",
+    "example_khowar": "namuti mo kose"
+  },
+  {
+    "khowar": "Narkoku",
+    "english": "rooster",
+    "example_khowar": "Narkoku khapirn"
+  },
+  {
+    "khowar": "nishik",
+    "english": "to sit",
+    "example_khowar": "phik bti nishik ma dish"
+  },
+  {
+    "khowar": "braghunu",
+    "english": "big bread",
+    "example_khowar": "lalot braghunu ko w"
+  },
+  {
+    "khowar": "nagah",
+    "english": "suddenly",
+    "example_khowar": "Tez bos nagah late boi"
+  },
+  {
+    "khowar": "Mahmezeik",
+    "english": "to jump",
+    "example_khowar": "Mahmezeik ma khush"
+  },
+  {
+    "khowar": "markhan",
+    "english": "Fog",
+    "example_khowar": "markhan sher ish khio no poshtam"
+  },
+  {
+    "khowar": "Maska",
+    "english": "butter",
+    "example_khowar": "nashta maska xuti astm bo maza arer"
+  },
+  {
+    "khowar": "choi",
+    "english": "Mason",
+    "example_khowar": "cboya kicha kori sabaq resn"
+  },
+  {
+    "khowar": "Mal",
+    "english": "nest",
+    "example_khowar": "boyiko Mal hera sher"
+  },
+  {
+    "khowar": "Lenju",
+    "english": "bark",
+    "example_khowar": "phurdo Lanju navoshtm"
+  },
+  {
+    "khowar": "losnuk",
+    "english": "morsel",
+    "example_khowar": "Losnuko phuk seq ko"
+  },
+  {
+    "khowar": "Lazek",
+    "english": "pounded split Wheat",
+    "example_khowar": "lazek kori asoni"
+  },
+  {
+    "khowar": "lablabu",
+    "english": "beet",
+    "example_khowar": "jhm lablabu bti shani"
+  },
+  {
+    "khowar": "tat",
+    "english": "father",
+    "example_khowar": "m tat mazdori koi"
+  },
+  {
+    "khowar": "zaq",
+    "english": "elder/big in size",
+    "example_khowar": "ma zaq kai mosh alti asur"
+  },
+  {
+    "khowar": "elder brother",
+    "english": "Elder brother",
+    "example_khowar": "ma zaq brar arabi asur"
+  },
+  {
+    "khowar": "bap",
+    "english": "grandfather",
+    "example_khowar": "m bapo bihti troi sal hoi"
+  },
+  {
+    "khowar": "mik",
+    "english": "uncle",
+    "example_khowar": "chuchi mikio duri biman"
+  },
+  {
+    "khowar": "bech",
+    "english": "aunt",
+    "example_khowar": "bechgini bo rakhumgin boni"
+  },
+  {
+    "khowar": "noves",
+    "english": "grandchildren",
+    "example_khowar": "azharo noves scout biru"
+  },
+  {
+    "khowar": "goomit",
+    "english": "brother-in-law",
+    "example_khowar": "goomitginian nasa parda korelik"
+  },
+  {
+    "khowar": "brexayu",
+    "english": "sister-in-law",
+    "example_khowar": "ma brexayu kuraghar"
+  },
+  {
+    "khowar": "noves",
+    "english": "nephew",
+    "example_khowar": "ma noves d bok awai"
+  },
+  {
+    "khowar": "mosh",
+    "english": "men/man",
+    "example_khowar": "awaratan muqabila moshgini bo korum kni"
+  },
+  {
+    "khowar": "daq",
+    "english": "boy",
+    "example_khowar": "haya zamano daqan bo kahil"
+  },
+  {
+    "khowar": "chicheq",
+    "english": "children",
+    "example_khowar": "schoola chicheq kam asuni w hanun"
+  },
+  {
+    "khowar": "cheq",
+    "english": "child",
+    "example_khowar": "cheqan ghon korum kosan na yr"
+  },
+  {
+    "khowar": "shabok",
+    "english": "groom",
+    "example_khowar": "shaboko troi baja angonyan"
+  },
+  {
+    "khowar": "jamar",
+    "english": "bride",
+    "example_khowar": "gul khano jamar polica navkar birai"
+  },
+  {
+    "khowar": "grambeshu",
+    "english": "neighbors",
+    "example_khowar": "ma grambeshan d jham lh"
+  },
+  {
+    "khowar": "dehqan",
+    "english": "peasant",
+    "example_khowar": "haya sal dehqanan fasel bo jam biti sheni"
+  },
+  {
+    "khowar": "shamba",
+    "english": "Saturday",
+    "example_khowar": "shamba anus school chuti sheni"
+  },
+  {
+    "khowar": "yakshamba",
+    "english": "Sunday",
+    "example_khowar": "yakshambo anus sarkari chuti"
+  },
+  {
+    "khowar": "dushamba",
+    "english": "Monday",
+    "example_khowar": "dushamben melpot bisi w"
+  },
+  {
+    "khowar": "seshamba",
+    "english": "Tuesday",
+    "example_khowar": "seshamben awa d Peshawarurot biman"
+  },
+  {
+    "khowar": "charshamba",
+    "english": "Wednesday",
+    "example_khowar": "charshamben afot bisiana?"
+  },
+  {
+    "khowar": "pachamba",
+    "english": "Thursday",
+    "example_khowar": "pachambo anus collegot ge w"
+  },
+  {
+    "khowar": "adina",
+    "english": "Friday",
+    "example_khowar": "adinen university azada n?"
+  },
+  {
+    "khowar": "anus",
+    "english": "day",
+    "example_khowar": "anuso tima korum ko"
+  },
+  {
+    "khowar": "choy",
+    "english": "night",
+    "example_khowar": "choyo koi bisan? chuchi bo w"
+  },
+  {
+    "khowar": "chuchi",
+    "english": "tomorrow /morning",
+    "example_khowar": "chuchi xot ye ge w nemexot"
+  },
+  {
+    "khowar": "pingah",
+    "english": "day after tomorrow",
+    "example_khowar": "pingahot payan ah aloniana?"
+  },
+  {
+    "khowar": "wezen",
+    "english": "yesterday",
+    "example_khowar": "wezen aslam d hay"
+  },
+  {
+    "khowar": "okhteeri",
+    "english": "day before yesterday",
+    "example_khowar": "okhteeri tu koi bi astaw ?"
+  },
+  {
+    "khowar": "anusi",
+    "english": "Everyday",
+    "example_khowar": "anusi ta kapal khiot chaman?"
+  },
+  {
+    "khowar": "mas",
+    "english": "month",
+    "example_khowar": "e mas prushti w ta korum bande asum"
+  },
+  {
+    "khowar": "prushti",
+    "english": "ago/before",
+    "example_khowar": "prushti zamana lothorowanan izzat oshoi"
+  },
+  {
+    "khowar": "haya sal",
+    "english": "this year",
+    "example_khowar": "haya sal ai bo taraqi arer"
+  },
+  {
+    "khowar": "giak sal",
+    "english": "Next year",
+    "example_khowar": "giak sal haya salo sar jam boi inshAllah"
+  },
+  {
+    "khowar": "namazdigar",
+    "english": "late afternoon",
+    "example_khowar": "namazdigara ma dura ge"
+  },
+  {
+    "khowar": "khuftan",
+    "english": "night prayer's time",
+    "example_khowar": "khuftanar achi beri n nise"
+  },
+  {
+    "khowar": "xot",
+    "english": "early",
+    "example_khowar": "chuchi xot kormot ge"
+  },
+  {
+    "khowar": "malal",
+    "english": "late",
+    "example_khowar": "malala messagan reply moko"
+  },
+  {
+    "khowar": "shaw",
+    "english": "fast",
+    "example_khowar": "zilzila ki arer durar Shaw yu niselik"
+  },
+  {
+    "khowar": "phat/ ada",
+    "english": "half",
+    "example_khowar": "phati roy boko ban doni"
+  },
+  {
+    "khowar": "paw kam",
+    "english": "quarter to",
+    "example_khowar": "paw kam e baja hoi"
+  },
+  {
+    "khowar": "paw bai",
+    "english": "quarter past",
+    "example_khowar": "juwar baw bai"
+  },
+  {
+    "khowar": "mukh",
+    "english": "face",
+    "example_khowar": "ta mukha dad sher"
+  },
+  {
+    "khowar": "sor/kapal",
+    "english": "head",
+    "example_khowar": "ta kapal jam hoya"
+  },
+  {
+    "khowar": "dro/phor",
+    "english": "hair",
+    "example_khowar": "phuran akhle"
+  },
+  {
+    "khowar": "peshani",
+    "english": "forehead",
+    "example_khowar": "ta peshania bakh w"
+  },
+  {
+    "khowar": "gech",
+    "english": "eye",
+    "example_khowar": "ta gech bo sheli lh yr"
+  },
+  {
+    "khowar": "bru",
+    "english": "eyebrows",
+    "example_khowar": "ta bruwan muxa kiagh sher"
+  },
+  {
+    "khowar": "naskar",
+    "english": "nose",
+    "example_khowar": "naskaro maxe"
+  },
+  {
+    "khowar": "apak",
+    "english": "mouth",
+    "example_khowar": "apaken lo det"
+  },
+  {
+    "khowar": "shoon",
+    "english": "lips",
+    "example_khowar": "ta shonan gaderi w awa"
+  },
+  {
+    "khowar": "don",
+    "english": "teeth/tooth",
+    "example_khowar": "ta dono muxo kiagh gheri sher"
+  },
+  {
+    "khowar": "mukho dok",
+    "english": "cheek",
+    "example_khowar": "ta mukho doka kiagh choki shr"
+  },
+  {
+    "khowar": "unu/hunu",
+    "english": "chin",
+    "example_khowar": "ta unu bo lot lh"
+  },
+  {
+    "khowar": "samlat",
+    "english": "moustache",
+    "example_khowar": "smalatan savzala nayia bi"
+  },
+  {
+    "khowar": "rigesh",
+    "english": "Beard",
+    "example_khowar": "righisho dish lot kori asos w"
+  },
+  {
+    "khowar": "gerdan",
+    "english": "nick",
+    "example_khowar": "gerdano d nige"
+  },
+  {
+    "khowar": "buk",
+    "english": "throat",
+    "example_khowar": "ma buka kiagh nishtai"
+  },
+  {
+    "khowar": "kuthu",
+    "english": "shoulder",
+    "example_khowar": "tan xawo kuthuwo nishe koi alosan"
+  },
+  {
+    "khowar": "host",
+    "english": "hand",
+    "example_khowar": "drot boghawa hosta kiagh kori alos"
+  },
+  {
+    "khowar": "dughor",
+    "english": "nail",
+    "example_khowar": "dughuran phuri nakhun polish diti asosa?"
+  },
+  {
+    "khowar": "chamot",
+    "english": "fingers",
+    "example_khowar": "chamotan xibiko bash zah aru"
+  },
+  {
+    "khowar": "hardi",
+    "english": "heart",
+    "example_khowar": "hardio korum leyo pump korik"
+  },
+  {
+    "khowar": "kerem",
+    "english": "back",
+    "example_khowar": "m keremtu bar sher"
+  },
+  {
+    "khowar": "dek",
+    "english": "leg",
+    "example_khowar": "dekan gani insan kaseer"
+  },
+  {
+    "khowar": "pong",
+    "english": "foot",
+    "example_khowar": "ma ponko zokh diti sher"
+  },
+  {
+    "khowar": "phost",
+    "english": "skin",
+    "example_khowar": "tu sha phosti"
+  },
+  {
+    "khowar": "ley",
+    "english": "blood",
+    "example_khowar": "ma pongo zokh diko sakht ley hai"
+  },
+  
+  {
+    "khowar": "kicha",
+    "english": "How",
+    "example_khowar": "kicha asos ?"
+  },
+  {
+    "khowar": "Jhm",
+    "english": "fine",
+    "example_khowar": "awa jhm asom"
+  },
+  {
+    "khowar": "to",
+    "english": "You",
+    "example_khowar": "to jhm asosa ?"
+  },
+  {
+    "khowar": "Dur",
+    "english": "Home",
+    "example_khowar": "ta dura tazgia ?"
+  },
+  {
+    "khowar": "korar",
+    "english": "where",
+    "example_khowar": "korar haw ?"
+  },
+  {
+    "khowar": "kosi",
+    "english": "journey",
+    "example_khowar": "jhm kosi Hawa?"
+  },
+  {
+    "khowar": "pong",
+    "english": "Foot",
+    "example_khowar": "pong th no chamytani?"
+  },
+  {
+    "khowar": "Achi",
+    "english": "go back /give me side",
+    "example_khowar": "Achi kiawat bisan ?"
+  },
+  {
+    "khowar": "Ademzada",
+    "english": "Aristocrat",
+    "example_khowar": "bo Ademzada mosh to"
+  },
+  {
+    "khowar": "Ayukun",
+    "english": "Eggs",
+    "example_khowar": "kakah ayukun dretaya?"
+  },
+  {
+    "khowar": "Baghatam",
+    "english": "I went",
+    "example_khowar": "awa baghatm to nishika dt"
+  },
+  {
+    "khowar": "Band",
+    "english": "Closed /close",
+    "example_khowar": "beri nisawa dowakhto band ko"
+  },
+  {
+    "khowar": "Birmogh",
+    "english": "Walnut",
+    "example_khowar": "birmogh xibiko bp kam boi"
+  },
+  {
+    "khowar": "Bom",
+    "english": "I can",
+    "example_khowar": "awa chaniko bom"
+  },
+  {
+    "khowar": "roy",
+    "english": "people",
+    "example_khowar": "bo kosiko royan khyala mat gederi renian"
+  },
+  {
+    "khowar": "ewali",
+    "english": "one person",
+    "example_khowar": "ewali ka ma qalamo angior lh"
+  },
+  {
+    "khowar": "nimex",
+    "english": "prayer",
+    "example_khowar": "Allaho lot hokum nimex korik"
+  },
+  {
+    "khowar": "Bum",
+    "english": "Earth",
+    "example_khowar": "no boshiko buma ochi yi no hani"
+  },
+  {
+    "khowar": "bachol",
+    "english": "calf",
+    "example_khowar": "leshu bachol arer"
+  },
+  {
+    "khowar": "Bukhtuywak",
+    "english": "Coward",
+    "example_khowar": "awa renian poshi sakht bukhtem"
+  },
+  {
+    "khowar": "ishnari",
+    "english": "something",
+    "example_khowar": "tu dura bi ma mackupo ishnarian ange"
+  },
+  {
+    "khowar": "Chan",
+    "english": "Naked",
+    "example_khowar": "hanun ahmado zapan nixi chan areni"
+  },
+  {
+    "khowar": "Chanchori",
+    "english": "Autumn",
+    "example_khowar": "awa chanchori axi asum"
+  },
+  {
+    "khowar": "Changik",
+    "english": "to lie",
+    "example_khowar": "siasatdan ziad changini"
+  },
+  {
+    "khowar": "chani",
+    "english": "baby goat",
+    "example_khowar": "ma chanio low oyoi"
+  },
+  {
+    "khowar": "chaqu",
+    "english": "knife",
+    "example_khowar": "chaquwo gani kharbuzo chine"
+  },
+  {
+    "khowar": "chichik",
+    "english": "learn",
+    "example_khowar": "haya zaman aio chichik bo zaruri biti sher"
+  },
+  {
+    "khowar": "kish",
+    "english": "Chitral",
+    "example_khowar": "reshuwan gani kishini"
+  },
+  {
+    "khowar": "chogh",
+    "english": "theaf",
+    "example_khowar": "police chogho dostani"
+  },
+  {
+    "khowar": "pai",
+    "english": "got",
+    "example_khowar": "ma josh pai asuni"
+  },
+  {
+    "khowar": "chum hosy",
+    "english": "smile",
+    "example_khowar": "chum hosy ki"
+  },
+  {
+    "khowar": "kiagh",
+    "english": "what",
+    "example_khowar": "hamuni bo dalman kiagh kosan"
+  },
+  {
+    "khowar": "Dakhma",
+    "english": "Pregnancy",
+    "example_khowar": "ma pai dakhma biti asor"
+  },
+  {
+    "khowar": "Dalum",
+    "english": "Pomegranate",
+    "example_khowar": "sakht dalum pochi biti sher"
+  },
+  {
+    "khowar": "Dang",
+    "english": "hard",
+    "example_khowar": "bo Dang mosh to"
+  },
+  {
+    "khowar": "Dodor",
+    "english": "Lizard",
+    "example_khowar": "dodor martm"
+  },
+  {
+    "khowar": "don",
+    "english": "ghee",
+    "example_khowar": "zaho don kam sher"
+  },
+  {
+    "khowar": "Don",
+    "english": "tooth",
+    "example_khowar": "don chaman"
+  },
+  {
+    "khowar": "dudari",
+    "english": "far",
+    "example_khowar": "azharo dur masar bo duderi sher"
+  },
+  {
+    "khowar": "Dukan",
+    "english": "Shop",
+    "example_khowar": "Dukani bi gosi"
+  },
+  {
+    "khowar": "Dumik",
+    "english": "Card Wool",
+    "example_khowar": "nani dumiko moxii asor"
+  },
+  {
+    "khowar": "Dundik",
+    "english": "Weave a Carpet",
+    "example_khowar": "Nan dundiko moxii asor"
+  },
+  {
+    "khowar": "dur",
+    "english": "house",
+    "example_khowar": "awa schoolot no gom ma dura korum sheni"
+  },
+  {
+    "khowar": "Faqat",
+    "english": "Only",
+    "example_khowar": "faqat pora aro"
+  },
+  {
+    "khowar": "zap",
+    "english": "clothes",
+    "example_khowar": "chitraro roy zapan bo khosheni"
+  },
+  {
+    "khowar": "gaderi",
+    "english": "mental/crazy",
+    "example_khowar": "shamsher asmaro muhabbata gaderi hoi"
+  },
+  {
+    "khowar": "duronk",
+    "english": "tall",
+    "example_khowar": "ahamd aslamo sar dronk"
+  },
+  {
+    "khowar": "Ghal",
+    "english": "Polo/ football",
+    "example_khowar": "sakht Ghal hoi"
+  },
+  {
+    "khowar": "Ghalamus",
+    "english": "low class person",
+    "example_khowar": "Ghalamus royan shum addat boni"
+  },
+  {
+    "khowar": "gordogh",
+    "english": "donkey",
+    "example_khowar": "baran gordogho teki diti alos"
+  },
+  {
+    "khowar": "Gosh",
+    "english": "Dough",
+    "example_khowar": "awa Gosh koman"
+  },
+  {
+    "khowar": "Grinij",
+    "english": "Rice",
+    "example_khowar": "ju man grinij ki honi yomuni nisir"
+  },
+  {
+    "khowar": "Gur",
+    "english": "Late",
+    "example_khowar": "aslamo duri gor asak birai"
+  },
+  {
+    "khowar": "ut",
+    "english": "Camel",
+    "example_khowar": "ut sehra hal boi"
+  },
+  {
+    "khowar": "Haya",
+    "english": "Here",
+    "example_khowar": "awa haya hatam"
+  },
+  {
+    "khowar": "heem",
+    "english": "Snow",
+    "example_khowar": "yomun ki hoi heem koi"
+  },
+  {
+    "khowar": "Hon",
+    "english": "flood",
+    "example_khowar": "hon giti brozo tabah arer"
+  },
+  {
+    "khowar": "Hoq",
+    "english": "Giant",
+    "example_khowar": "hoq ma xiboyan"
+  },
+  {
+    "khowar": "chust",
+    "english": "very beautiful",
+    "example_khowar": "awa ta sar chust"
+  },
+  {
+    "khowar": "ishkama",
+    "english": "stomach",
+    "example_khowar": "aslamo ishkama chameko aspatali awani"
+  },
+  {
+    "khowar": "ishperu",
+    "english": "White",
+    "example_khowar": "ishparo rang m bo khosh"
+  },
+  {
+    "khowar": "ishpashor",
+    "english": "father-in-law",
+    "example_khowar": "sajido ishpashoro nam ahmad"
+  },
+  {
+    "khowar": "kam",
+    "english": "less",
+    "example_khowar": "salim wezena kam shapik xiboi"
+  },
+  {
+    "khowar": "Jamar",
+    "english": "son- In - lawa",
+    "example_khowar": "Jamar daq bo shali"
+  },
+  {
+    "khowar": "dar",
+    "english": "wood/timber",
+    "example_khowar": "abadio daran kra gantaw?"
+  },
+  {
+    "khowar": "Jenjer",
+    "english": "Chain",
+    "example_khowar": "renio jenjero kura lakhi asos"
+  },
+  {
+    "khowar": "gogh",
+    "english": "worm",
+    "example_khowar": "gogh faslan tabah areni"
+  },
+  {
+    "khowar": "perek",
+    "english": "scarf/ shawl",
+    "example_khowar": "peteko kapala peche"
+  },
+  {
+    "khowar": "istan",
+    "english": "roof",
+    "example_khowar": "boshiko kamzor istan chatini"
+  },
+  {
+    "khowar": "Juwari",
+    "english": "Corn",
+    "example_khowar": "juwarian leko time hoi"
+  },
+  {
+    "khowar": "Kaa",
+    "english": "who",
+    "example_khowar": "Kaa asos ?"
+  },
+  {
+    "khowar": "Kachgogho",
+    "english": "silkworm",
+    "example_khowar": "Kachgogho dos tam"
+  },
+  {
+    "khowar": "kahdu",
+    "english": "calabash",
+    "example_khowar": "kahdu shakh sher hanon"
+  },
+  {
+    "khowar": "kalapat",
+    "english": "How long",
+    "example_khowar": "kalapat gos durot"
+  },
+  {
+    "khowar": "Kama",
+    "english": "How many",
+    "example_khowar": "tasum kama dana qalam sheni"
+  },
+  {
+    "khowar": "kan",
+    "english": "Tree",
+    "example_khowar": "chitrara xulio kan bo ziad sheni"
+  },
+  {
+    "khowar": "duwaht",
+    "english": "door",
+    "example_khowar": "awa ta duwahto bila asom"
+  },
+  {
+    "khowar": "khalaw",
+    "english": "Mouse",
+    "example_khowar": "gonji bo khalaw asoni"
+  },
+  {
+    "khowar": "Khonza",
+    "english": "Queen",
+    "example_khowar": "khonza wa ma kimari"
+  },
+  {
+    "khowar": "kuroi",
+    "english": "Red",
+    "example_khowar": "kuroi ran aslamo khosh"
+  },
+  {
+    "khowar": "Kulum",
+    "english": "Deep",
+    "example_khowar": "ma shana bo kulum chat sher"
+  },
+  {
+    "khowar": "Kumal",
+    "english": "Chimney",
+    "example_khowar": "khowar khatana kumal boi roshtio bachen"
+  },
+  {
+    "khowar": "Kumoro",
+    "english": "Girl",
+    "example_khowar": "kumoran ziad sabaq no reni"
+  },
+  {
+    "khowar": "khiobachen",
+    "english": "For what",
+    "example_khowar": "tu tan mexo khiobachen dos"
+  },
+  {
+    "khowar": "Laghal",
+    "english": "Lapis lazuli",
+    "example_khowar": "laghal durdana xaw"
+  },
+  {
+    "khowar": "Lakhe",
+    "english": "keep it",
+    "example_khowar": "Lakhe ta hajata goi"
+  },
+  {
+    "khowar": "Leshu",
+    "english": "cow",
+    "example_khowar": "lesho cheero chayo diko mazadar chai boi"
+  },
+  {
+    "khowar": "Lot",
+    "english": "Big",
+    "example_khowar": "ma shana sakht lot kan sher"
+  },
+  {
+    "khowar": "Lothoro",
+    "english": "Elder",
+    "example_khowar": "lothorowan izzato korik chicheqan farz"
+  },
+  {
+    "khowar": "Low",
+    "english": "Fox",
+    "example_khowar": "low kahakan oyoi"
+  },
+  {
+    "khowar": "Lu",
+    "english": "word",
+    "example_khowar": "e Lu domn la kar ko"
+  },
+  {
+    "khowar": "Lu dik",
+    "english": "speaking too much",
+    "example_khowar": "bo Lu dik ta khush"
+  },
+  {
+    "khowar": "Ma",
+    "english": "My",
+    "example_khowar": "ma nasvar ahmado sum sher"
+  },
+  {
+    "khowar": "Ma gani alos",
+    "english": "Marry me",
+    "example_khowar": "Ma gani alos"
+  },
+  {
+    "khowar": "Machih",
+    "english": "Honey",
+    "example_khowar": "Machih xibosana"
+  },
+  {
+    "khowar": "Madiyan",
+    "english": "A female Horse",
+    "example_khowar": "bo Madiyan biti asos"
+  },
+  {
+    "khowar": "Malum",
+    "english": "Awareness",
+    "example_khowar": "mate Malum nki"
+  },
+  {
+    "khowar": "Mama",
+    "english": "Mother's brother",
+    "example_khowar": "ma Mama giti asor"
+  },
+  {
+    "khowar": "Maqsum",
+    "english": "innocent boy",
+    "example_khowar": "bo  Maqsum daq"
+  },
+  {
+    "khowar": "Mekh",
+    "english": "Nail",
+    "example_khowar": "khanjo Mekh domn"
+  },
+  {
+    "khowar": "Moko",
+    "english": "please Don't",
+    "example_khowar": "Moko la yr"
+  },
+  {
+    "khowar": "Moroy",
+    "english": "Deer",
+    "example_khowar": "Moroy her asonii"
+  },
+  {
+    "khowar": "Mosh",
+    "english": "Husband",
+    "example_khowar": "ma Mosh gti asor"
+  },
+  {
+    "khowar": "Mosim",
+    "english": "Weather",
+    "example_khowar": "Mosim hanon jhm sher"
+  },
+  {
+    "khowar": "Mul",
+    "english": "Bed",
+    "example_khowar": "Mul ko la"
+  },
+  {
+    "khowar": "Mula",
+    "english": "Under",
+    "example_khowar": "aba h Mula asor la"
+  },
+  {
+    "khowar": "Mulan",
+    "english": "Lower",
+    "example_khowar": "Mulan g wa"
+  },
+  {
+    "khowar": "Naf",
+    "english": "Navel",
+    "example_khowar": "Naf chamn"
+  },
+  {
+    "khowar": "Nahang",
+    "english": "Orge",
+    "example_khowar": "bo Nahang bosn"
+  },
+  {
+    "khowar": "Nakh",
+    "english": "A floor",
+    "example_khowar": "Nakh komn"
+  },
+  {
+    "khowar": "Nal",
+    "english": "Horseshoe",
+    "example_khowar": "istorot Nal chamymn"
+  },
+  {
+    "khowar": "Nan",
+    "english": "Mother",
+    "example_khowar": "ma shirn Nan"
+  },
+  {
+    "khowar": "Noghor",
+    "english": "Fort",
+    "example_khowar": "Noghoro bi astm"
+  },
+  {
+    "khowar": "Nola",
+    "english": "No",
+    "example_khowar": "Nola no gomn"
+  },
+  {
+    "khowar": "Nuqsan",
+    "english": "Accident",
+    "example_khowar": "tanty Nuqsan mo Tara"
+  },
+  {
+    "khowar": "Nuzhan",
+    "english": "Unknown",
+    "example_khowar": "Tan soro Nuzhan mo ko"
+  },
+  {
+    "khowar": "Nyof",
+    "english": "Nine",
+    "example_khowar": "Nyof Dana boni la"
+  },
+  {
+    "khowar": "Obritay",
+    "english": "He Died",
+    "example_khowar": "okho Obritay"
+  },
+  {
+    "khowar": "Och",
+    "english": "Green",
+    "example_khowar": "Bo Och xagha la"
+  },
+  {
+    "khowar": "Pakol",
+    "english": "Chitrali cap",
+    "example_khowar": "Pakol suro dt"
+  },
+  {
+    "khowar": "Pandir",
+    "english": "Cheese",
+    "example_khowar": "Pandir tat angoma"
+  },
+  {
+    "khowar": "Paranu",
+    "english": "Old",
+    "example_khowar": "bo Paranu berirr"
+  },
+  {
+    "khowar": "Pariyan",
+    "english": "Fairies",
+    "example_khowar": "pariyan Nan sar de shali wa"
+  },
+  {
+    "khowar": "Pech",
+    "english": "Hota",
+    "example_khowar": "Pech ogh sher hostan nigy"
+  },
+  {
+    "khowar": "Pherwanu",
+    "english": "Fireplace",
+    "example_khowar": "Shapikn Pherwanu Tara"
+  },
+  {
+    "khowar": "Phonik",
+    "english": "Dance",
+    "example_khowar": "Phonik o bosa"
+  },
+  {
+    "khowar": "Phuk",
+    "english": "Baby",
+    "example_khowar": "ma Phuk xow"
+  },
+  {
+    "khowar": "Posh",
+    "english": "Dung",
+    "example_khowar": "Shali Posh Nan"
+  },
+  {
+    "khowar": "Post Warzun",
+    "english": "Bat",
+    "example_khowar": "Post Warzun hs"
+  },
+  {
+    "khowar": "Pulmunduk",
+    "english": "Butterfly",
+    "example_khowar": "bo shali Pulmunduk"
+  },
+  {
+    "khowar": "Pushi",
+    "english": "Cat",
+    "example_khowar": "bo shali Pushi"
+  },
+  {
+    "khowar": "Qayi",
+    "english": "Heavy",
+    "example_khowar": "Qayi ber bar"
+  },
+  {
+    "khowar": "Qayamt",
+    "english": "Expensive",
+    "example_khowar": "Dukandr Qayamt koin"
+  },
+  {
+    "khowar": "Riphe",
+    "english": "Stand up",
+    "example_khowar": "chuchii raghsti Riphe"
+  },
+  {
+    "khowar": "Rigish",
+    "english": "Goatee",
+    "example_khowar": "Rigish o akhly"
+  },
+  {
+    "khowar": "Riwish",
+    "english": "Grain",
+    "example_khowar": "istorot Riwish dat"
+  },
+  {
+    "khowar": "Roy",
+    "english": "People",
+    "example_khowar": "bo Roy astani"
+  },
+  {
+    "khowar": "Sardaway",
+    "english": "underground water",
+    "example_khowar": "Sardaway bi ogh angy la"
+  },
+  {
+    "khowar": "Sarhat",
+    "english": "Border",
+    "example_khowar": "bo Sarhat la aty xagha"
+  },
+  {
+    "khowar": "Sayi",
+    "english": "Soot",
+    "example_khowar": "Sayi lo prow"
+  },
+  {
+    "khowar": "Saza",
+    "english": "Punishment",
+    "example_khowar": "ta Saza dalik la"
+  },
+  {
+    "khowar": "Shapir",
+    "english": "Wolf",
+    "example_khowar": "Shapir hai Bach por"
+  },
+  {
+    "khowar": "Sheli",
+    "english": "Beautiful",
+    "example_khowar": "bo sheli berii"
+  },
+  {
+    "khowar": "Sher",
+    "english": "Lion",
+    "example_khowar": "Sher mosh wa to"
+  },
+  {
+    "khowar": "Shilogh",
+    "english": "Story",
+    "example_khowar": "Nani Shilogh dt la"
+  },
+  {
+    "khowar": "Shinjur",
+    "english": "Olive",
+    "example_khowar": "Shinjur hamit"
+  },
+  {
+    "khowar": "Shunj",
+    "english": "",
+    "example_khowar": "Shunj mate dt zapo suyi mn"
+  },
+  {
+    "khowar": "Sin",
+    "english": "River",
+    "example_khowar": "Sin ziad btii goyan"
+  },
+  {
+    "khowar": "Siri",
+    "english": "Barley",
+    "example_khowar": "Haya sal Siri jhm hoi"
+  },
+  {
+    "khowar": "islak",
+    "english": "unfermented",
+    "example_khowar": "chapoti islak bti sher"
+  },
+  {
+    "khowar": "Amu",
+    "english": "uncooked",
+    "example_khowar": "halwa Amu berii"
+  },
+  {
+    "khowar": "Andau",
+    "english": "Fever",
+    "example_khowar": "Ma miki Andau xoni bti asor"
+  },
+  {
+    "khowar": "Anzeik",
+    "english": "To sent",
+    "example_khowar": "Ma brar maty istor Anzetyi"
+  },
+  {
+    "khowar": "Ahti",
+    "english": "satisfied",
+    "example_khowar": "Ahti no hotam"
+  },
+  {
+    "khowar": "Bardox",
+    "english": "Axe",
+    "example_khowar": "Bardoxo sora dar chiniman"
+  },
+  {
+    "khowar": "Brezayu",
+    "english": "Sister in law",
+    "example_khowar": "Brezayini bo izat koni"
+  },
+  {
+    "khowar": "Basonu",
+    "english": "song",
+    "example_khowar": "parano Basonu okhsuno bti shani"
+  },
+  {
+    "khowar": "Bosk",
+    "english": "Thick",
+    "example_khowar": "Bosk zap yomno Bach jhm"
+  },
+  {
+    "khowar": "bosik",
+    "english": "Rain",
+    "example_khowar": "Jo bs ho boiran"
+  },
+  {
+    "khowar": "Boyuzu",
+    "english": "Frog",
+    "example_khowar": "Buyuzu bkhi Bai"
+  },
+  {
+    "khowar": "Bumbur",
+    "english": "bumblebee",
+    "example_khowar": "Bumbur ki prai sakht chamaer"
+  },
+  {
+    "khowar": "Buu",
+    "english": "owl",
+    "example_khowar": "Buu anuso no pasher"
+  },
+  {
+    "khowar": "bech",
+    "english": "Aunt",
+    "example_khowar": "bechu poshow bi astm"
+  },
+  {
+    "khowar": "Birmoy",
+    "english": "Walnut",
+    "example_khowar": "haya sal Birmoy jhm bti shani"
+  },
+  {
+    "khowar": "Belik",
+    "english": "swaddle",
+    "example_khowar": "dako Beli ki kia kosn"
+  },
+  {
+    "khowar": "paxturi",
+    "english": "Sunny",
+    "example_khowar": "paxturi xagha niyamt show taror"
+  },
+  {
+    "khowar": "pazal",
+    "english": "Shepherd",
+    "example_khowar": "pazal payan numa angoi"
+  },
+  {
+    "khowar": "Posp",
+    "english": "Wool",
+    "example_khowar": "Pospar shu sowz boi"
+  },
+  {
+    "khowar": "Phox",
+    "english": "Soft",
+    "example_khowar": "poshur phox beri"
+  },
+  {
+    "khowar": "Phur",
+    "english": "Peak",
+    "example_khowar": "tonishu zoma phura Hal boi"
+  },
+  {
+    "khowar": "phordu",
+    "english": "Plant",
+    "example_khowar": "phordu choki shani"
+  },
+  {
+    "khowar": "Phost",
+    "english": "Skin",
+    "example_khowar": "Phost lain no boin"
+  },
+  {
+    "khowar": "Tal",
+    "english": "Key",
+    "example_khowar": "Tal tong hoi"
+  },
+  {
+    "khowar": "Tao",
+    "english": "cooking iron",
+    "example_khowar": "Tao chapik koni"
+  },
+  {
+    "khowar": "trin",
+    "english": "buttermilk",
+    "example_khowar": "shut trin no xibom"
+  },
+  {
+    "khowar": "tonisu",
+    "english": "ibex",
+    "example_khowar": "tonisu xang zoma Hal boi"
+  },
+  {
+    "khowar": "thulax",
+    "english": "sickle",
+    "example_khowar": "thulax ma chamuti prai"
+  },
+  {
+    "khowar": "thamamu",
+    "english": "Many",
+    "example_khowar": "thamamu roi asoni"
+  },
+  {
+    "khowar": "toqheik",
+    "english": "to cluck",
+    "example_khowar": "kahak  toqheiran"
+  },
+  {
+    "khowar": "tong",
+    "english": "pear",
+    "example_khowar": "tong no pchi sher"
+  },
+  {
+    "khowar": "jabaja",
+    "english": "unable to move",
+    "example_khowar": "miki jabaja bti asor"
+  },
+  {
+    "khowar": "jip",
+    "english": "pocket",
+    "example_khowar": "jip bakh bti sher"
+  },
+  {
+    "khowar": "droch",
+    "english": "grapes",
+    "example_khowar": "droch lai prai"
+  },
+  {
+    "khowar": "driyanu",
+    "english": "landslide",
+    "example_khowar": "ta xagha faqat driyanu beri"
+  },
+  {
+    "khowar": "dimay",
+    "english": "brain",
+    "example_khowar": "dimay kharb hoi"
+  },
+  {
+    "khowar": "Dunik",
+    "english": "think",
+    "example_khowar": "bo dunika prai"
+  },
+  {
+    "khowar": "duyur",
+    "english": "fingernails",
+    "example_khowar": "duyurn royeko mo laky"
+  },
+  {
+    "khowar": "don",
+    "english": "tooth",
+    "example_khowar": "don chumiko kalirn"
+  },
+  {
+    "khowar": "zay",
+    "english": "animal fat",
+    "example_khowar": "zay shoshop"
+  },
+  {
+    "khowar": "zanu",
+    "english": "knee",
+    "example_khowar": "zanu chaman"
+  },
+  {
+    "khowar": "sauz",
+    "english": "blue or green",
+    "example_khowar": "sauz shotor masom nki"
+  },
+  {
+    "khowar": "sasusan",
+    "english": "iris",
+    "example_khowar": "sasusan bo hardi chukono gambori"
+  },
+  {
+    "khowar": "qalanq",
+    "english": "fixed",
+    "example_khowar": "shapik hamishae qalanq xibalik"
+  },
+  {
+    "khowar": "kiphini",
+    "english": "wooden spoon",
+    "example_khowar": "kiphinio sora"
+  },
+  {
+    "khowar": "kitori",
+    "english": "dried mulberries",
+    "example_khowar": "mrachan chani kitori dreni"
+  },
+  {
+    "khowar": "kramik",
+    "english": "threshing",
+    "example_khowar": "kramik shorogh hoi"
+  },
+  {
+    "khowar": "kuluchi",
+    "english": "chick",
+    "example_khowar": "kuluchi tan nano guna asoni"
+  },
+  {
+    "khowar": "khanj",
+    "english": "wall",
+    "example_khowar": "khatanu khanj sahi nki"
+  }
+]

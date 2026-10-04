@@ -1,0 +1,3923 @@
+[
+  {
+    "khowar": "chamek",
+    "variants": [
+      "chamuran"
+    ],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "hurting/paining",
+        "example_khowar": "ma kapal chamuran",
+        "example_english": "my head is hurting"
+      }
+    ]
+  },
+  {
+    "khowar": "aan",
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "high mountain slopes",
+        "example_khowar": "aantu sakht sheli gambori sheni",
+        "example_english": "There are extremely beautiful flowers in high mountain slopes"
+      }
+    ]
+  },
+  {
+    "khowar": "aeh",
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "up",
+        "example_khowar": "ahmad ah biran",
+        "example_english": "ahmad is going up"
+      }
+    ]
+  },
+  {
+    "khowar": "af",
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "down",
+        "example_khowar": "ugh af beran",
+        "example_english": "water is flowing down"
+      }
+    ]
+  },
+  {
+    "khowar": "ahti",
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "satisfied/with full of stomach",
+        "example_khowar": "ahti no hotam",
+        "example_english": "i didn't get enough to fill my stomach"
+      }
+    ]
+  },
+  {
+    "khowar": "alhi",
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "duck",
+        "example_khowar": "alhio khon alhio gerdana",
+        "example_english": "The murder of a duck is its own fault"
+      }
+    ]
+  },
+  {
+    "khowar": "alik",
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "to take /to carry",
+        "example_khowar": "dhuweko aliko bosa",
+        "example_english": "can you carry the rifle"
+      }
+    ]
+  },
+  {
+    "khowar": "alu",
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "potatoes",
+        "example_khowar": "alu madaklashta jam boni",
+        "example_english": "potatoes grow well in madaklasht"
+      }
+    ]
+  },
+  {
+    "khowar": "amboh",
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "many",
+        "example_khowar": "amboh ayukun no letam",
+        "example_english": "i didn't find Many eggs"
+      }
+    ]
+  },
+  {
+    "khowar": "amu",
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "uncooked",
+        "example_khowar": "halwa amu berai",
+        "example_english": "the halwa is not thoroughly cooked"
+      }
+    ]
+  },
+  {
+    "khowar": "andaw",
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "fever",
+        "example_khowar": "ma miki andaw xuni biti asur",
+        "example_english": "my uncle has a fever"
+      }
+    ]
+  },
+  {
+    "khowar": "angar",
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "fire",
+        "example_khowar": "angar boghdu birai",
+        "example_english": "The fire has gone out"
+      }
+    ]
+  },
+  {
+    "khowar": "anzek",
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "to send",
+        "example_khowar": "awa nishan anzetam",
+        "example_english": "i sent a gift"
+      }
+    ]
+  },
+  {
+    "khowar": "apak",
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "mouth",
+        "example_khowar": "daqo apak chamuran",
+        "example_english": "The boy's mouth is hurting"
+      }
+    ]
+  },
+  {
+    "khowar": "ashru",
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "tears",
+        "example_khowar": "ashruwan ghochar kori ma nasa hai",
+        "example_english": "weeping waterfall of tears he came to me"
+      }
+    ]
+  },
+  {
+    "khowar": "asqan",
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "easy",
+        "example_khowar": "lo dik asqan korik giran",
+        "example_english": "its easy to talk but its hard to do"
+      }
+    ]
+  },
+  {
+    "khowar": "asqar",
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "lungs",
+        "example_khowar": "poshi asqari choki bokht hoi",
+        "example_english": "The cat grabbed hold of lungs"
+      }
+    ]
+  },
+  {
+    "khowar": "ayi",
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "snake",
+        "example_khowar": "ayi beer ,beer malot",
+        "example_english": "a snack goes only to its own nest"
+      }
+    ]
+  },
+  {
+    "khowar": "ayukun",
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "egg",
+        "example_khowar": "kahak ayukun dretai",
+        "example_english": "The hen laid an egg"
+      }
+    ]
+  },
+  {
+    "khowar": "bakh",
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "hole",
+        "example_khowar": "chaijush bakh biti sher",
+        "example_english": "There is a hole in the teakettle"
+      }
+    ]
+  },
+  {
+    "khowar": "balek",
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "to defeat",
+        "example_khowar": "pahlawan safante baletai",
+        "example_english": "The wrestler defeated all of them"
+      }
+    ]
+  },
+  {
+    "khowar": "bar",
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "load/burden",
+        "example_khowar": "gali bar aloyan",
+        "example_english": "the car carrying load"
+      }
+    ]
+  },
+  {
+    "khowar": "bas",
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "flame",
+        "example_khowar": "bas ta paler",
+        "example_english": "The flame will burn you"
+      }
+    ]
+  },
+  {
+    "khowar": "bashonu",
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "song",
+        "example_khowar": "paranu bashonu rokhsonu biti sheni",
+        "example_english": "The old songs have been forgotten"
+      }
+    ]
+  },
+  {
+    "khowar": "baw",
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "bundle",
+        "example_khowar": "baw josh bishir rupayya",
+        "example_english": "a bundle of fodder is twenty rupees"
+      }
+    ]
+  },
+  {
+    "khowar": "blach",
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "short",
+        "example_khowar": "blach daqan fawja no ganinian",
+        "example_english": "They don't take short boys in the army"
+      }
+    ]
+  },
+  {
+    "khowar": "blang",
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Open space/gap",
+        "example_khowar": "low kahako gani e blangen nisi baghai",
+        "example_english": "The fox took the hen and escaped through the gap"
+      }
+    ]
+  },
+  {
+    "khowar": "brar",
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "brother",
+        "example_khowar": "braro loli ischaro alos",
+        "example_english": "look at the brother and marry the sister"
+      }
+    ]
+  },
+  {
+    "khowar": "break",
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "to die",
+        "example_khowar": "hase jihazar you gheri obritai",
+        "example_english": "he/she died in a plane crash"
+      }
+    ]
+  },
+  {
+    "khowar": "brenik",
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "to shear / to cut hair",
+        "example_khowar": "hse kelian brenitai",
+        "example_english": "she/he sheared the sheap"
+      }
+    ]
+  },
+  {
+    "khowar": "ekama",
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "few",
+        "example_khowar": "ekama xunu numa goni",
+        "example_english": "a few persons have not yet turned up"
+      }
+    ]
+  },
+  {
+    "khowar": "hamoghar achi /hayasum",
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "after that/after today",
+        "example_khowar": "hayasum wa masum lo no det",
+        "example_english": "don't talk to me after today"
+      }
+    ]
+  },
+  {
+    "khowar": "hera",
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "there",
+        "example_khowar": "hera kiagh sher?",
+        "example_english": "there is something"
+      }
+    ]
+  },
+  {
+    "khowar": "hosum",
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "with him / with them/with her",
+        "example_khowar": "awa hosum muhabbat koman",
+        "example_english": "i love her/him"
+      }
+    ]
+  },
+  {
+    "khowar": "ishlik",
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "smooth",
+        "example_khowar": "jam ishlik daro ganas ange",
+        "example_english": "bring a nice smooth piece of wood"
+      }
+    ]
+  },
+  {
+    "khowar": "ishnari",
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "thing",
+        "example_khowar": "kia ishnari mat dosana?",
+        "example_english": "do you want to give me something?"
+      }
+    ]
+  },
+  {
+    "khowar": "ishperu",
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "white",
+        "example_khowar": "bo roy ishperu rango khosheni",
+        "example_english": "many people like white color"
+      }
+    ]
+  },
+  {
+    "khowar": "iskordi",
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "short",
+        "example_khowar": "ma piran iskurdi",
+        "example_english": "my shirt is short"
+      }
+    ]
+  },
+  {
+    "khowar": "ispa",
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "our/we/us",
+        "example_khowar": "ispa xagha bo ushak",
+        "example_english": "our place is very cold"
+      }
+    ]
+  },
+  {
+    "khowar": "istri",
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "female/feminine",
+        "example_khowar": "pai istri chani arer",
+        "example_english": "The goat gave birth to a female kid"
+      }
+    ]
+  },
+  {
+    "khowar": "jam",
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "well/good/best",
+        "example_khowar": "hes bo jam mosh",
+        "example_english": "he is  good man"
+      }
+    ]
+  },
+  {
+    "khowar": "kanduri ?",
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "how much?",
+        "example_khowar": "tasum kanduri rupayya sheni?",
+        "example_english": "how much money do you have?"
+      }
+    ]
+  },
+  {
+    "khowar": "kosum ?",
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "with whom?",
+        "example_khowar": "to kosum muhabbat kosan ?",
+        "example_english": "with whom your in love?"
+      }
+    ]
+  },
+  {
+    "khowar": "lu",
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "say",
+        "example_khowar": "e apak lu di no prai",
+        "example_english": "he didn't even say a single sentence"
+      }
+    ]
+  },
+  {
+    "khowar": "ludoyan",
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "speaking /talking/ talking to",
+        "example_khowar": "hes bo jam lo doyan",
+        "example_english": "he is speaking/talking good words"
+      }
+    ]
+  },
+  {
+    "khowar": "mosh",
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "men/man",
+        "example_khowar": "hase jam mosh oshoi",
+        "example_english": "he was a good man."
+
+      }
+    ]
+  },
+  
+
+  {
+    "khowar": "och",
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "green",
+        "example_khowar": "gaz och biti sheni",
+        "example_english": "The grass has become green"
+      }
+    ]
+  },
+  {
+    "khowar": "oche",
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "and",
+        "example_khowar": "awa oche ma dinar khal e barabar biruwa",
+        "example_english": "would that i and my believed were of like mind"
+      }
+    ]
+  },
+  {
+    "khowar": "toq",
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "mud",
+        "example_khowar": "gali toqo giri sher",
+        "example_english": "The car is stuck in mud"
+      }
+    ]
+  },
+  {
+    "khowar": "uch",
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "spring",
+        "example_khowar": "melpa uch bo sheni",
+        "example_english": "there are many springs in melp"
+      }
+    ]
+  },
+  {
+    "khowar": "uchoghun",
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "liquid",
+        "example_khowar": "Uchoghun shiaq ko",
+        "example_english": "make thin mud"
+      }
+    ]
+  },
+  {
+    "khowar": "uogh",
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "water",
+        "example_khowar": "uogh lachuran",
+        "example_english": "The water is boiling"
+      }
+    ]
+  },
+  {
+    "khowar": "ushak",
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "cold",
+        "example_khowar": "choyo ma ushak arer",
+        "example_english": "last night i felt cold"
+      }
+    ]
+  },
+  {
+    "khowar": "ushtrukhik",
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "to sneeze",
+        "example_khowar": "choi rosht dika pat ushtrukhitam",
+        "example_english": "last night i sneezed all night"
+      }
+    ]
+  },
+  {
+    "khowar": "ushturik",
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "to run away/escape",
+        "example_khowar": "chogh polico mular ushturtai",
+        "example_english": "the thiaf escaped from the police"
+      }
+    ]
+  },
+  {
+    "khowar": "usnek",
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "to lift",
+        "example_khowar": "haya bohto usnek bosa",
+        "example_english": "can you lift this rock"
+      },
+      {
+        "meaning_id": 2,
+        "english": "swim",
+        "example_khowar": "daq chato usnenian",
+        "example_english": "The boys are swimming in the pool"
+      }
+    ]
+  },
+  {
+    "khowar": "utik",
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "enter/ go into",
+        "example_khowar": "hes ragheshti duri utitai",
+        "example_english": "he/she went to home early"
+      }
+    ]
+  },
+  {
+    "khowar": "utruchik /utruchi",
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "torn",
+        "example_khowar": "ma petek utruci sher",
+        "example_english": "my dopattah is torn"
+      }
+    ]
+  },
+  {
+    "khowar": "usnek",
+    "variants": [
+      "usnenian"
+    ],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "to lift",
+        "example_khowar": "haya bohto usnek bosa",
+        "example_english": "can you lift this rock"
+      },
+      {
+        "meaning_id": 2,
+        "english": "swim",
+        "example_khowar": "daq chato usnenian",
+        "example_english": "The boys are swimming in the pool"
+      }
+    ]
+  },
+  
+  {
+    "khowar": "kicha",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "How",
+        "example_khowar": "kicha asos ?",
+        "example_english": "how are you?"
+      }
+    ]
+  },
+  {
+    "khowar": "Jam",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "fine",
+        "example_khowar": "awa jam asom",
+        "example_english": "i am fine"
+      }
+    ]
+  },
+  {
+    "khowar": "to",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "You",
+        "example_khowar": "to jam asosa ?",
+        "example_english": "how are you doing?"
+      }
+    ]
+  },
+  {
+    "khowar": "Dur",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Home",
+        "example_khowar": "ta dura tazgia ?",
+        "example_english": "is your family fine?"
+      }
+    ]
+  },
+  {
+    "khowar": "korar",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "where",
+        "example_khowar": "korar haw ?",
+        "example_english": "where do you come from?"
+      }
+    ]
+  },
+  {
+    "khowar": "kos",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "whose",
+        "example_khowar": "haya pen kos?",
+        "example_english": "whose is this pen?"
+      }
+    ]
+  },
+  {
+    "khowar": "pong",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Foot",
+        "example_khowar": "pong th no chamytani?",
+        "example_english": "did your feet hurt?"
+      }
+    ]
+  },
+  {
+    "khowar": "Achii",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "go back/return",
+        "example_khowar": "Achii kiawt bisn ?",
+        "example_english": "when are you going back?"
+      }
+    ]
+  },
+  {
+    "khowar": "Ademzada",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Aristocrat",
+        "example_khowar": "bo Ademzada mosh to",
+        "example_english": "Your an aristocrat"
+      }
+    ]
+  },
+  {
+    "khowar": "Ayukun",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Eggs",
+        "example_khowar": "Ayukun tat pachyni",
+        "example_english": "we will cook eggs for you"
+      }
+    ]
+  },
+  {
+    "khowar": "Batam",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "I went",
+        "example_khowar": "awa batam to nishika det",
+        "example_english": "Please have a seat, I am leaving now"
+      }
+    ]
+  },
+  {
+    "khowar": "Band",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Closed",
+        "example_khowar": "achii dowakhto band ko",
+        "example_english": "close the door"
+      }
+    ]
+  },
+  {
+    "khowar": "Birmogh",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Walnut",
+        "example_khowar": "birmogh ma bo khosh",
+        "example_english": "i like walnut very much"
+      }
+    ]
+  },
+  {
+    "khowar": "Bom",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "I can",
+        "example_khowar": "awa chaniko bom",
+        "example_english": "i can lie"
+      }
+    ]
+  },
+  {
+    "khowar": "Bok",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Wife",
+        "example_khowar": "hes ma Bok",
+        "example_english": "she is my wife"
+      }
+    ]
+  },
+  {
+    "khowar": "Brargini",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Brothers",
+        "example_khowar": "het ma brargini",
+        "example_english": "They are my brothers"
+      }
+    ]
+  },
+  {
+    "khowar": "Bulbul",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Nightingale",
+        "example_khowar": "hes ma Bulbul wa",
+        "example_english": "She is my nightingale"
+      }
+    ]
+  },
+  {
+    "khowar": "Boom",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Earth",
+        "example_khowar": "Boom dang asman xang",
+        "example_english": "The Earth is hard, the sky is higha"
+      }
+    ]
+  },
+  {
+    "khowar": "But",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Shoes",
+        "example_khowar": "But anje",
+        "example_english": "wear your shoes"
+      }
+    ]
+  },
+  {
+    "khowar": "Bukhtuwak",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Coward",
+        "example_khowar": "bo Bukhtuwak to",
+        "example_english": "your very coward"
+      }
+    ]
+  },
+  {
+    "khowar": "Chamut",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Finger",
+        "example_khowar": "Chamut chaman sakht",
+        "example_english": "my finger is hurting too much"
+      }
+    ]
+  },
+  {
+    "khowar": "Chan",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Naked",
+        "example_khowar": "cheqo chan kori ghusul parani",
+        "example_english": "They took off the child's clothes and gave them a bath"
+      }
+    ]
+  },
+  {
+    "khowar": "Chanchori",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "the month of October",
+        "example_khowar": "sakht chanchori bti sher",
+        "example_english": "leaves are falling"
+      }
+    ]
+  },
+  {
+    "khowar": "Changik",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "to lie",
+        "example_khowar": "bo changi taw",
+        "example_english": "you lied too much"
+      }
+    ]
+  },
+  {
+    "khowar": "chani",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "baby goat",
+        "example_khowar": "pai chani arer",
+        "example_english": "the goat gives birth to a baby"
+      }
+    ]
+  },
+  {
+    "khowar": "chaqu",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "knife",
+        "example_khowar": "chaquwo gani sabzian chine",
+        "example_english": "Cut the vegetables with a knife."
+      }
+    ]
+  },
+  {
+    "khowar": "chichik",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "learn",
+        "example_khowar": "bo jhm chichi asor",
+        "example_english": "he learned very well."
+      }
+    ]
+  },
+  {
+    "khowar": "chitrar",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Chitral",
+        "example_khowar": "ma shali chitrar",
+        "example_english": "my beautiful Chitral."
+      }
+    ]
+  },
+  {
+    "khowar": "chogh",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "switch /thief",
+        "example_khowar": "police shogho dostai",
+        "example_english": "The police have caught the thief"
+      }
+    ]
+  },
+  {
+    "khowar": "Chuchii",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "tomorrow",
+        "example_khowar": "Chuchii besi",
+        "example_english": "we will go tomorrow"
+      }
+    ]
+  },
+  {
+    "khowar": "chum hosy",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "smile",
+        "example_khowar": "chum hosy ki",
+        "example_english": "smile please"
+      }
+    ]
+  },
+  {
+    "khowar": "chuy",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Night",
+        "example_khowar": "chuy hoi parisi",
+        "example_english": "its night, let's sleep."
+      }
+    ]
+  },
+  {
+    "khowar": "Dakhma",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Pregnancy",
+        "example_khowar": "ma pai dakhma bti asor",
+        "example_english": "my goal has become pregnant"
+      }
+    ]
+  },
+  {
+    "khowar": "Dalum",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Pomegranate",
+        "example_khowar": "sakht dalum pochi biti sher",
+        "example_english": "pomegranates have ripened"
+      }
+    ]
+  },
+  {
+    "khowar": "Dang",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "hard",
+        "example_khowar": "bokhto sar chumur dang",
+        "example_english": "iron is harder than Stone"
+      }
+    ]
+  },
+  {
+    "khowar": "Dodor",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Lizard",
+        "example_khowar": "dodor martm",
+        "example_english": "i killed lizard"
+      }
+    ]
+  },
+  {
+    "khowar": "Dhon",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "ghee",
+        "example_khowar": "dhon mate dt la",
+        "example_english": "give me ghee please"
+      }
+    ]
+  },
+  {
+    "khowar": "Don",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "tooth",
+        "example_khowar": "ma don chaman",
+        "example_english": "My tooth is hurting."
+      }
+    ]
+  },
+  {
+    "khowar": "dudari",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "far",
+        "example_khowar": "school ma durar duderi sher",
+        "example_english": "school is farther from my home"
+      }
+    ]
+  },
+  {
+    "khowar": "Dukan",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Shop",
+        "example_khowar": "Dukani bisi",
+        "example_english": "let's go to shop"
+      }
+    ]
+  },
+  {
+    "khowar": "Dumik",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Card Wool",
+        "example_khowar": "nani dumiko moxii asor",
+        "example_english": "the grand-mother is busy in card wool"
+      }
+    ]
+  },
+  {
+    "khowar": "Dundik",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Weave a Carpet",
+        "example_khowar": "Nan dundiko moxii asor",
+        "example_english": "My mother is busy in weaving."
+      }
+    ]
+  },
+  {
+    "khowar": "dur",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "home/house",
+        "example_khowar": "awa durot biaman",
+        "example_english": "i am going to home."
+      }
+    ]
+  },
+  {
+    "khowar": "ge",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "come",
+        "example_khowar": "chuchi schoolot ge",
+        "example_english": "come to school tomorrow."
+      }
+    ]
+  },
+  {
+    "khowar": "Fayda",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Advantage",
+        "example_khowar": "bo fayda arer",
+        "example_english": "he got a good advantage."
+      }
+    ]
+  },
+  {
+    "khowar": "Fil",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Elephant",
+        "example_khowar": "kia lot Fil poshtam",
+        "example_english": "i saw a big elephant."
+      }
+    ]
+  },
+  {
+    "khowar": "Gadari",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Crazy",
+        "example_khowar": "bo Gadari mosh la",
+        "example_english": "he is a crazy man."
+      }
+    ]
+  },
+  {
+    "khowar": "Ghal",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Polo",
+        "example_khowar": "daq ghal konian",
+        "example_english": "The boys playing football/polo."
+      }
+    ]
+  },
+  {
+    "khowar": "Ghalamus",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "low class person",
+        "example_khowar": "Ghalamus mosh beraw",
+        "example_english": "you're a low class person"
+      }
+    ]
+  },
+  {
+    "khowar": "bisi",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "let's go",
+        "example_khowar": "ge bisi",
+        "example_english": "let's go"
+      }
+    ]
+  },
+  {
+    "khowar": "gosh",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Dough",
+        "example_khowar": "awa Gosh koman",
+        "example_english": "I'm making the dough."
+      }
+    ]
+  },
+  {
+    "khowar": "Grinj",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Rice",
+        "example_khowar": "grinj khatum hoi",
+        "example_english": "there is no rice"
+      }
+    ]
+  },
+  {
+    "khowar": "goor",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Late",
+        "example_khowar": "goor ko haw?",
+        "example_english": "Why you're late?"
+      }
+    ]
+  },
+  {
+    "khowar": "Hardi",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Heart",
+        "example_khowar": "hardio korum leyo pump korik",
+        "example_english": "The heart pumps the blood."
+      }
+    ]
+  },
+  {
+    "khowar": "Haya",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Here",
+        "example_khowar": "awa haya hatam",
+        "example_english": "i am reached here."
+      }
+    ]
+  },
+  {
+    "khowar": "heem",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Snow",
+        "example_khowar": "sakht Heem arer",
+        "example_english": "there is too much snowfall"
+      }
+    ]
+  },
+  {
+    "khowar": "Hon",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "flood",
+        "example_khowar": "sakht hon hai",
+        "example_english": "there is a huge flood"
+      }
+    ]
+  },
+  {
+    "khowar": "Hoq",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Giant",
+        "example_khowar": "he duri hoq asor",
+        "example_english": "there is a giant in that house"
+      }
+    ]
+  },
+  {
+    "khowar": "hera",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "there",
+        "example_khowar": "hera ka asur",
+        "example_english": "someone is there."
+      }
+    ]
+  },
+  {
+    "khowar": "ishkama",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "stomach",
+        "example_khowar": "ishkama chaman",
+        "example_english": "my stomach is hurting."
+      }
+    ]
+  },
+  {
+    "khowar": "ishperu",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "White",
+        "example_khowar": "awa ishpero ranag gali gantam",
+        "example_english": "i brought a white color car."
+      }
+    ]
+  },
+  {
+    "khowar": "ley",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "blood",
+        "example_khowar": "ma hosta ley nisitai",
+        "example_english": "my hand is bleeding."
+      }
+    ]
+  },
+  {
+    "khowar": "istor",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "horse",
+        "example_khowar": "awa de istor gantam",
+        "example_english": "i am also brought a horse"
+      }
+    ]
+  },
+  {
+    "khowar": "Jamar",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "bride",
+        "example_khowar": "jamar hai",
+        "example_english": "the bride has arrived."
+      }
+    ]
+  },
+  {
+    "khowar": "prushti",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "before/earlier",
+        "example_khowar": "prushti zamana roy bo korum korawutani",
+        "example_english": "earlier people were hard-working"
+      }
+    ]
+  },
+  {
+    "khowar": "Jenjer",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Chain",
+        "example_khowar": "Jenjero mate dt",
+        "example_english": "give me the chain"
+      }
+    ]
+  },
+  {
+    "khowar": "gordogh",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "donkey",
+        "example_khowar": "gordogh bar sereer",
+        "example_english": "donkey Carry loads."
+      }
+    ]
+  },
+  {
+    "khowar": "host",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "hand",
+        "example_khowar": "ma host zah sheni",
+        "example_english": "my hands are wet."
+      }
+    ]
+  },
+  {
+    "khowar": "boht",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "stone",
+        "example_khowar": "phara boht sher",
+        "example_english": "there is a stone"
+      }
+    ]
+  },
+  {
+    "khowar": "Juwari",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Corn",
+        "example_khowar": "juwari kishiman",
+        "example_english": "i am plowing corn."
+      }
+    ]
+  },
+  {
+    "khowar": "Kaa",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "who",
+        "example_khowar": "Kaa asos ?",
+        "example_english": "who are you?"
+      }
+    ]
+  },
+  {
+    "khowar": "Kachgogho",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "silkworm",
+        "example_khowar": "Kachgogho dos tam",
+        "example_english": "i caught a silkworm."
+      }
+    ]
+  },
+  {
+    "khowar": "phara",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "there",
+        "example_khowar": "aslam phara asur",
+        "example_english": "aslam is there."
+      }
+    ]
+  },
+  {
+    "khowar": "kalapat",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "How long",
+        "example_khowar": "kalapat gos durot",
+        "example_english": "when will you be home."
+      }
+    ]
+  },
+  {
+    "khowar": "Kama",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "How many",
+        "example_khowar": "kama dana qalam tasum sheni",
+        "example_english": "how many pens do you have?"
+      }
+    ]
+  },
+  {
+    "khowar": "kan",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Tree",
+        "example_khowar": "boyik kana Nishi asor",
+        "example_english": "the bird is sitting in the tree."
+      }
+    ]
+  },
+  {
+    "khowar": "Kapal",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Head",
+        "example_khowar": "Kapal chaman",
+        "example_english": "my head is hurting"
+      }
+    ]
+  },
+  {
+    "khowar": "khalaw",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Mouse",
+        "example_khowar": "poshi khalawo dostai",
+        "example_english": "The cat caught the mouse."
+      }
+    ]
+  },
+  {
+    "khowar": "Khonza",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Queen",
+        "example_khowar": "khonza wa ma kimari",
+        "example_english": "my wife is queen."
+      }
+    ]
+  },
+  {
+    "khowar": "Kruy",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Red",
+        "example_khowar": "kruy rang",
+        "example_english": "red color"
+      }
+    ]
+  },
+  {
+    "khowar": "Kulum",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Deep",
+        "example_khowar": "m deha sakht kulum chat sher",
+        "example_english": "There is a deep lake in my Village."
+      }
+    ]
+  },
+  {
+    "khowar": "Kumal",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Chimney",
+        "example_khowar": "Kumla kia diti ge",
+        "example_english": "close the chimney"
+      }
+    ]
+  },
+  {
+    "khowar": "Kumoru",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Girl",
+        "example_khowar": "awa hanun sakht sheli kumoru poshtam",
+        "example_english": "i saw a very beautiful girl today."
+      }
+    ]
+  },
+  {
+    "khowar": "khio bachen",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "For what",
+        "example_khowar": "khio bachen khafa asos",
+        "example_english": "for what you're sad about."
+      }
+    ]
+  },
+  {
+    "khowar": "chat",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "lake",
+        "example_khowar": "daq chato usnenian.",
+        "example_english": "the boys are swimming in the lake."
+      }
+    ]
+  },
+  {
+    "khowar": "Lakhe",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "keep",
+        "example_khowar": "mat cheer lakhe",
+        "example_english": "keep milk for me"
+      }
+    ]
+  },
+  {
+    "khowar": "Leshu",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "cow",
+        "example_khowar": "leshu cheer",
+        "example_english": "cow's milk."
+      }
+    ]
+  },
+  {
+    "khowar": "Lot",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Big",
+        "example_khowar": "phara bo lot kan sher",
+        "example_english": "there is a big tree there."
+      }
+    ]
+  },
+  {
+    "khowar": "Lothoro",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Elder",
+        "example_khowar": "lothorowan izzato korik",
+        "example_english": "we should respect elders."
+      }
+    ]
+  },
+  {
+    "khowar": "reni",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "dog",
+        "example_khowar": "reni waqiran",
+        "example_english": "the dog is burking."
+      }
+    ]
+  },
+  {
+    "khowar": "Lu",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "word",
+        "example_khowar": "ma luwo ghawro sora kar ko",
+        "example_english": "listen to me carefully."
+      }
+    ]
+  },
+  {
+    "khowar": "Lu dik",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "To Speak",
+        "example_khowar": "bo Lu dik ta khush",
+        "example_english": "you like to speak."
+      }
+    ]
+  },
+  {
+    "khowar": "Ma",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "My",
+        "example_khowar": "hes ma mobile",
+        "example_english": "this is my phone"
+      }
+    ]
+  },
+  {
+    "khowar": "Ma gani alos",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Marry me",
+        "example_khowar": "Ma gani alos",
+        "example_english": "marry me"
+      }
+    ]
+  },
+  {
+    "khowar": "machi",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Honey",
+        "example_khowar": "Machih xibosana",
+        "example_english": "do you like to eat honey."
+      }
+    ]
+  },
+  {
+    "khowar": "ispa",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "we/ our",
+        "example_khowar": "ispa hanun melptu bi astam",
+        "example_english": "we went to melp today."
+      }
+    ]
+  },
+  {
+    "khowar": "pata",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "aware/know",
+        "example_khowar": "mate pate niki",
+        "example_english": "I don't know"
+      }
+    ]
+  },
+  {
+    "khowar": "Mama",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "uncle",
+        "example_khowar": "ma Mama giti asor",
+        "example_english": "my uncle has arrived."
+      }
+    ]
+  },
+  {
+    "khowar": "nigik",
+    "variants": [
+      "nigi"
+    ],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "wash",
+        "example_khowar": "hostan nigi ge shapikot",
+        "example_english": "wash your hands to eat."
+      }
+    ]
+  },
+  {
+    "khowar": "mikh",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Nail",
+        "example_khowar": "khanjo Mikh doman",
+        "example_english": "i am putting a nail in the wall."
+      }
+    ]
+  },
+  {
+    "khowar": "Moko",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "please Don't",
+        "example_khowar": "Moko la yr",
+        "example_english": "please don't do that."
+      }
+    ]
+  },
+  {
+    "khowar": "Moroy",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Deer",
+        "example_khowar": "Moroy hera asoni",
+        "example_english": "deer are there."
+      }
+    ]
+  },
+  {
+    "khowar": "koman",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "doing",
+        "example_khowar": "awa korum koman",
+        "example_english": "i am doing work."
+      }
+    ]
+  },
+  {
+    "khowar": "xagha",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "place",
+        "example_khowar": "chitral jam xagha",
+        "example_english": "chitral is a good place"
+      }
+    ]
+  },
+  {
+    "khowar": "Mul",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Bed",
+        "example_khowar": "ma mulan jama",
+        "example_english": "prepare my bed."
+      }
+    ]
+  },
+  {
+    "khowar": "Mula",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Under",
+        "example_khowar": "akram kano mula nishi asur",
+        "example_english": "akram is sitting under the tree."
+      }
+    ]
+  },
+  {
+    "khowar": "oshoi",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "was",
+        "example_khowar": "hase jam mosh oshoi",
+        "example_english": "he was a good man."
+      }
+    ]
+  },
+  {
+    "khowar": "Naf",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Navel",
+        "example_khowar": "Naf chaman",
+        "example_english": "navel is hurting."
+      }
+    ]
+  },
+  {
+    "khowar": "Nahang",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Orge",
+        "example_khowar": "bo Nahang bosan",
+        "example_english": "you're orge."
+      }
+    ]
+  },
+  {
+    "khowar": "Nakh",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "chitrali bed",
+        "example_khowar": "asif nakha pori asur",
+        "example_english": "asif slept in the chitrali bed."
+      }
+    ]
+  },
+  {
+    "khowar": "Nal",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Horseshoe",
+        "example_khowar": "istorot nal savzeman",
+        "example_english": "i am making shoes for the horse."
+      }
+    ]
+  },
+  {
+    "khowar": "Nan",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Mother",
+        "example_khowar": "ma nan ma yadi goyan",
+        "example_english": "i am missing my mom."
+      }
+    ]
+  },
+  {
+    "khowar": "Noghor",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Fort",
+        "example_khowar": "Noghoro bi astam",
+        "example_english": "i went to fort."
+      }
+    ]
+  },
+  {
+    "khowar": "Nola",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "No",
+        "example_khowar": "Nola no goman",
+        "example_english": "No, i am not coming."
+      }
+    ]
+  },
+  {
+    "khowar": "ahdet",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "scroll",
+        "example_khowar": "mobila reelan ah det",
+        "example_english": "scroll reels in mobile."
+      }
+    ]
+  },
+  {
+    "khowar": "Nuzhan",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Unknown",
+        "example_khowar": "Tan soro Nuzhan mo ko",
+        "example_english": "don't act as unknown."
+      }
+    ]
+  },
+  {
+    "khowar": "niof",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Nine",
+        "example_khowar": "Niof Dana boni la",
+        "example_english": "They may be nine."
+      }
+    ]
+  },
+  {
+    "khowar": "obritai",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Died",
+        "example_khowar": "hase hnun obritai",
+        "example_english": "he died today."
+      }
+    ]
+  },
+  {
+    "khowar": "Och",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Green",
+        "example_khowar": "Bo Och xagha la",
+        "example_english": "its a very green place."
+      }
+    ]
+  },
+  {
+    "khowar": "Pakol",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Chitrali cap",
+        "example_khowar": "Pakol suro det",
+        "example_english": "put chitrali cap."
+      }
+    ]
+  },
+  {
+    "khowar": "Pandir",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Cheese",
+        "example_khowar": "Pandir tat angoma",
+        "example_english": "do you want cheese."
+      }
+    ]
+  },
+  {
+    "khowar": "Paranu",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Old",
+        "example_khowar": "ma mobile paranu biti sher",
+        "example_english": "my phone has become old."
+      }
+    ]
+  },
+  {
+    "khowar": "Pariyan",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Fairies",
+        "example_khowar": "pariyan Nan sar de shali wa",
+        "example_english": "beautiful more than fairies."
+      }
+    ]
+  },
+  {
+    "khowar": "Pech",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "hot",
+        "example_khowar": "Pech ogho sora hostan nige",
+        "example_english": "wash your hands with hot water."
+      }
+    ]
+  },
+  {
+    "khowar": "Pherwanu",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Fireplace",
+        "example_khowar": "Shapikan Pherwanu Tara",
+        "example_english": "give me fireplace"
+      }
+    ]
+  },
+  {
+    "khowar": "Phonik",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Dance",
+        "example_khowar": "phoniko bosa",
+        "example_english": "can you dance."
+      }
+    ]
+  },
+  {
+    "khowar": "ingar",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "for nothing",
+        "example_khowar": "ingar giti astam",
+        "example_english": "i came for nothing."
+      }
+    ]
+  },
+  {
+    "khowar": "Posh",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Dung",
+        "example_khowar": "zamendaran doro posho istimal konian",
+        "example_english": "Farmers often use animal dung as a natural fertilizer to enrich the soil."
+      }
+    ]
+  },
+  {
+    "khowar": "kiagh koki",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "do something",
+        "example_khowar": "kiagh koki",
+        "example_english": "do something"
+      }
+    ]
+  },
+  {
+    "khowar": "Pulmunduk",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Butterfly",
+        "example_khowar": "pulmunduk gamboria nishi asur",
+        "example_english": "The butterfly is sitting in the flower."
+      }
+    ]
+  },
+  {
+    "khowar": "Pushi",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Cat",
+        "example_khowar": "pushi mezo muli asur",
+        "example_english": "The cat is under the table."
+      }
+    ]
+  },
+  {
+    "khowar": "Qayi",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Heavy",
+        "example_khowar": "haya bokht dish qayi berai w",
+        "example_english": "this stone is too heavy."
+      }
+    ]
+  },
+  {
+    "khowar": "piye",
+    "variants": [
+      "peek"
+    ],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "drink",
+        "example_khowar": "ogh piye",
+        "example_english": "drink water."
+      }
+    ]
+  },
+  {
+    "khowar": "Riphe",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "wake up/Stand up",
+        "example_khowar": "chuchi ragheshti Riphe",
+        "example_english": "wake up early in the morning."
+      }
+    ]
+  },
+  {
+    "khowar": "Rigish",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "beard",
+        "example_khowar": "rigisho akhle",
+        "example_english": "dress your beard."
+      }
+    ]
+  },
+  {
+    "khowar": "Riwish",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Grain",
+        "example_khowar": "istorot Riwish dat",
+        "example_english": "give grain the horse."
+      }
+    ]
+  },
+  {
+    "khowar": "Roy",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "People",
+        "example_khowar": "bo Roy astani",
+        "example_english": "There were a huge number of people."
+      }
+    ]
+  },
+  {
+    "khowar": "Sardaway",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "underground water",
+        "example_khowar": "Sardaway bi ogh angy la",
+        "example_english": "get under ground water."
+      }
+    ]
+  },
+  {
+    "khowar": "niki",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "absence",
+        "example_khowar": "aslam dura niki",
+        "example_english": "Aslam is not at home"
+      }
+    ]
+  },
+  {
+    "khowar": "khanj",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "wall",
+        "example_khowar": "khanj ah nistani",
+        "example_english": "The walls has been completed."
+      }
+    ]
+  },
+  {
+    "khowar": "hanu",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "cover",
+        "example_khowar": "kitabo hanu det",
+        "example_english": "put the book in the cover."
+      }
+    ]
+  },
+  {
+    "khowar": "Shapir",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Wolf",
+        "example_khowar": "shapir khatarnak",
+        "example_english": "wolf is dangerous."
+      }
+    ]
+  },
+  {
+    "khowar": "Sheli",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Beautiful",
+        "example_khowar": "tu sheli",
+        "example_english": "you're beautiful."
+      }
+    ]
+  },
+  {
+    "khowar": "kom",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "i will",
+        "example_khowar": "awa ta khoshan kom",
+        "example_english": "i will make you happy."
+      }
+    ]
+  },
+  {
+    "khowar": "Shilogh",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Story",
+        "example_khowar": "Nani Shilogh det la",
+        "example_english": "Please my grandmother told us a story."
+      }
+    ]
+  },
+  {
+    "khowar": "Shinjur",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Olive",
+        "example_khowar": "Shinjur hamit",
+        "example_english": "these are olive."
+      }
+    ]
+  },
+  {
+    "khowar": "Shunj",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "",
+        "example_khowar": "Shunj mate dt zapo suyi mn",
+        "example_english": ""
+      }
+    ]
+  },
+  {
+    "khowar": "Sin",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "River",
+        "example_khowar": "Sin ziad biti goyan",
+        "example_english": "the river is coming in huge volume."
+      }
+    ]
+  },
+  {
+    "khowar": "Siri",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Barley",
+        "example_khowar": "mat siri shapik ko",
+        "example_english": "make barely bread for me."
+      }
+    ]
+  },
+  {
+    "khowar": "ishlak",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "unfermented",
+        "example_khowar": "chapoti ishlak biti sher",
+        "example_english": "the bread is unfermented."
+      }
+    ]
+  },
+  {
+    "khowar": "Amu",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "uncooked",
+        "example_khowar": "halwa Amu beri",
+        "example_english": "the halwa is uncooked."
+      }
+    ]
+  },
+  {
+    "khowar": "Andaw",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Fever",
+        "example_khowar": "Ma miki Andai xoni biti asor",
+        "example_english": "my uncle has a fever."
+      }
+    ]
+  },
+  {
+    "khowar": "Anzek",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "sent",
+        "example_khowar": "Ma brar mate qalam anzetai",
+        "example_english": "my brother sent me a pen."
+      }
+    ]
+  },
+  {
+    "khowar": "Ahti",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "satisfied",
+        "example_khowar": "Ahti no hotam",
+        "example_english": "i am not satisfied ."
+      }
+    ]
+  },
+  {
+    "khowar": "Bardokh",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Axe",
+        "example_khowar": "bardokho sora daro chine",
+        "example_english": "broke the woods by axe."
+      }
+    ]
+  },
+  {
+    "khowar": "bisana?",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "are you going?",
+        "example_khowar": "afot bisana?",
+        "example_english": "Are you going to down-district."
+      }
+    ]
+  },
+  {
+    "khowar": "bashonu",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "song",
+        "example_khowar": "paranu bashonu chaka",
+        "example_english": "play old songs."
+      }
+    ]
+  },
+  {
+    "khowar": "Bosk",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Thick",
+        "example_khowar": "bosk shapik ko",
+        "example_english": "make thick bread."
+      }
+    ]
+  },
+  {
+    "khowar": "boshik",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Rain",
+        "example_khowar": "ju bas hoi bashiran",
+        "example_english": "it's been raining for two  days."
+      }
+    ]
+  },
+  {
+    "khowar": "boghuzu",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Frog",
+        "example_khowar": "boghuzu phara asur",
+        "example_english": "frog is there."
+      }
+    ]
+  },
+  {
+    "khowar": "Bumbur",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "bumblebee",
+        "example_khowar": "Bumbur ki prai sakht chamer",
+        "example_english": "Bumblebee bites hards too much."
+      }
+    ]
+  },
+  {
+    "khowar": "Bou",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "owl",
+        "example_khowar": "Bou anuso no pasher",
+        "example_english": "The owl cannot see in day time"
+      }
+    ]
+  },
+  {
+    "khowar": "bech",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Aunt",
+        "example_khowar": "becho poshow bi astam",
+        "example_english": "i went to visit my aunt."
+      }
+    ]
+  },
+  {
+    "khowar": "Birmogh",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Walnut",
+        "example_khowar": "haya sal Birmoy jam biti sheni.",
+        "example_english": "walnut grows too much this year."
+      }
+    ]
+  },
+  {
+    "khowar": "teza",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "fast",
+        "example_khowar": "af teza",
+        "example_english": "go fast."
+      }
+    ]
+  },
+  {
+    "khowar": "pakhturi",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Sunny  place",
+        "example_khowar": "pakhturia nishe",
+        "example_english": "sit in a sunny place."
+      }
+    ]
+  },
+  {
+    "khowar": "paxal",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Shepherd",
+        "example_khowar": "paxal payan numa angoi",
+        "example_english": "The shepherd didn't get the sheep yet."
+      }
+    ]
+  },
+  {
+    "khowar": "Poshp",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Wool",
+        "example_khowar": "poshpo xarap lech boni",
+        "example_english": "wool made socks are very warm."
+      }
+    ]
+  },
+  {
+    "khowar": "xarap",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "socks",
+        "example_khowar": "ma xarapan ange",
+        "example_english": "get my socks."
+      }
+    ]
+  },
+  {
+    "khowar": "dune",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "think",
+        "example_khowar": "dune ta yadi goi",
+        "example_english": "think you can remember."
+      }
+    ]
+  },
+  {
+    "khowar": "phordu",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Plant",
+        "example_khowar": "phordu choki sheni",
+        "example_english": "plants started to grow."
+      }
+    ]
+  },
+  {
+    "khowar": "Phost",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Skin",
+        "example_khowar": "ma phost sha",
+        "example_english": "my skin is black."
+      }
+    ]
+  },
+  {
+    "khowar": "Tal",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Key",
+        "example_khowar": "Tal tong hoi",
+        "example_english": "i lost key"
+      }
+    ]
+  },
+  {
+    "khowar": "Taw",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "cooking iron",
+        "example_khowar": "tawa shapik koni",
+        "example_english": "cooking iron is used to make bread."
+      }
+    ]
+  },
+  {
+    "khowar": "trin",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "buttermilk",
+        "example_khowar": "shut trin no xibom",
+        "example_english": "i do not eat bitter buttermilk."
+      }
+    ]
+  },
+  {
+    "khowar": "tonishu",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "ibex",
+        "example_khowar": "tonishu xang zoma Hal boi",
+        "example_english": "ibex lives in the peak of mountains."
+      }
+    ]
+  },
+  {
+    "khowar": "thulakh",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "sickle",
+        "example_khowar": "thulakh ma chamuti prai",
+        "example_english": "sictkle has cut my finger."
+      }
+    ]
+  },
+  {
+    "khowar": "thamamu",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Many",
+        "example_khowar": "thamamu roi asoni",
+        "example_english": "There are many people"
+      }
+    ]
+  },
+  {
+    "khowar": "toqek",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "to cluck",
+        "example_khowar": "kahak  toqeran",
+        "example_english": "the hen is clucking."
+      }
+    ]
+  },
+  {
+    "khowar": "lakhe",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "keep",
+        "example_khowar": "paisan lakhe",
+        "example_english": "keep the money."
+      }
+    ]
+  },
+  {
+    "khowar": "jabaja",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "unable to move",
+        "example_khowar": "miki jabaja biti asur",
+        "example_english": "uncle is unable to move."
+      }
+    ]
+  },
+  {
+    "khowar": "jip",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "pocket",
+        "example_khowar": "jip bakh biti sher",
+        "example_english": "my pocket is broken."
+      }
+    ]
+  },
+  {
+    "khowar": "droch",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "grapes",
+        "example_khowar": "droch bezemiman",
+        "example_english": "i am selling grapes."
+      }
+    ]
+  },
+  {
+    "khowar": "driyanu",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "landslide",
+        "example_khowar": "ta xagha faqat driyanu beri",
+        "example_english": "The landslide is high in your area."
+      }
+    ]
+  },
+  {
+    "khowar": "dimagh",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "brain",
+        "example_khowar": "dimagh pura jismo control koyan",
+        "example_english": "The brain controls the whole body."
+      }
+    ]
+  },
+  {
+    "khowar": "Dunik",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "think",
+        "example_khowar": "duni lo det",
+        "example_english": "think before speaking."
+      }
+    ]
+  },
+  {
+    "khowar": "dughoor",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "fingernails",
+        "example_khowar": "dughooran chine",
+        "example_english": "cut your fingernails."
+      }
+    ]
+  },
+  {
+    "khowar": "don",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "tooth",
+        "example_khowar": "don chomiko kaliran",
+        "example_english": "He/she crying due to tooth pain."
+      }
+    ]
+  },
+  {
+    "khowar": "zagh",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "animal fat",
+        "example_khowar": "zagha shosp",
+        "example_english": "shoshp from animal fat ."
+      }
+    ]
+  },
+  {
+    "khowar": "zanu",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "knee",
+        "example_khowar": "zanu chaman",
+        "example_english": "my knees are hurting."
+      }
+    ]
+  },
+  {
+    "khowar": "chapoti",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "bread",
+        "example_khowar": "chapoti xibe",
+        "example_english": "eat bread."
+      }
+    ]
+  },
+  {
+    "khowar": "sasusan",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "iris",
+        "example_khowar": "sasusan bo hardi chukono gambori",
+        "example_english": "iris is a heart touching flower."
+      }
+    ]
+  },
+  {
+    "khowar": "khelki",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "window",
+        "example_khowar": "khelkian band ko",
+        "example_english": "close the windows"
+      }
+    ]
+  },
+  {
+    "khowar": "kiphini",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "wooden spoon",
+        "example_khowar": "khipinio sora shapik xibe",
+        "example_english": "eat by wooden spoon."
+      }
+    ]
+  },
+  {
+    "khowar": "xan",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "spirit/soul",
+        "example_khowar": "ta bachen xano dom",
+        "example_english": "i can sacrifice my spirit for you."
+      }
+    ]
+  },
+  {
+    "khowar": "kramik",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "threshing",
+        "example_khowar": "karamik shurogh honi",
+        "example_english": "the threshing has been started."
+      }
+    ]
+  },
+  {
+    "khowar": "kuluchi",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "chick",
+        "example_khowar": "kuluchi tan nano guna asuni",
+        "example_english": "The chickens are with their mother."
+      }
+    ]
+  },
+  {
+    "khowar": "khamakha",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "must",
+        "example_khowar": "chuchi durot khamakha ge",
+        "example_english": "you must come home tomorrow."
+      }
+    ]
+  },
+  {
+    "khowar": "gosh",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "dough",
+        "example_khowar": "shapikot gosh koman",
+        "example_english": "i am making dough for bread."
+      }
+    ]
+  },
+  
+  {
+    "khowar": "Ko",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Do",
+        "example_khowar": "Duro korman ko",
+        "example_english": "Do your home work"
+      }
+    ]
+  },
+  {
+    "khowar": "No Koo",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Don't do",
+        "example_khowar": "Duro korman no ko",
+        "example_english": "Don't your home work"
+      }
+    ]
+  },
+  {
+    "khowar": "Xibe",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Eat",
+        "example_khowar": "Shapik xibe",
+        "example_english": "Eat your food"
+      }
+    ]
+  },
+  {
+    "khowar": "piye",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Drink",
+        "example_khowar": "ogh piye",
+        "example_english": "Drink water"
+      }
+    ]
+  },
+  {
+    "khowar": "Ruphe",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Stand up",
+        "example_khowar": "shaw Ah Ruphe",
+        "example_english": "Stand up fast"
+      }
+    ]
+  },
+  {
+    "khowar": "nishe",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Sit down",
+        "example_khowar": "shaw nishe",
+        "example_english": "Sit down fast"
+      }
+    ]
+  },
+  {
+    "khowar": "haya ge",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Come here",
+        "example_khowar": "haya ge ma xaw",
+        "example_english": "Come here my child"
+      }
+    ]
+  },
+  {
+    "khowar": "hera boghe",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Go there",
+        "example_khowar": "hera boghe ma xaw",
+        "example_english": "Go there my child"
+      }
+    ]
+  },
+  {
+    "khowar": "ye lole",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Look here",
+        "example_khowar": "ye lole la ma xaw",
+        "example_english": "Look here my child"
+      }
+    ]
+  },
+  {
+    "khowar": "duwahto hure",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Open the door",
+        "example_khowar": "duwahto huri ge",
+        "example_english": "Open the door and come in"
+      }
+    ]
+  },
+  {
+    "khowar": "Kitabo ange",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Bring the book",
+        "example_khowar": "kamrayi bi ma kitabo ange",
+        "example_english": "go to the room and bring my book"
+      }
+    ]
+  },
+  {
+    "khowar": "Ma pashawe",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Show mee",
+        "example_khowar": "Ma pashawe kiag hes",
+        "example_english": "Show mee what is that"
+      }
+    ]
+  },
+  {
+    "khowar": "Chal det",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Clap your hands",
+        "example_khowar": "chal det basheman",
+        "example_english": "Clap your hands I'll sing a song"
+      }
+    ]
+  },
+  {
+    "khowar": "Phik bos",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Keep Quiet",
+        "example_khowar": "Phik bos wa lo mo det",
+        "example_english": "keep quiet don't talk again"
+      }
+    ]
+  },
+  {
+    "khowar": "Awa",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "I",
+        "example_khowar": "Awa andreni goma ?",
+        "example_english": "May I come in"
+      }
+    ]
+  },
+  {
+    "khowar": "Madato",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Help",
+        "example_khowar": "Awa ta kia madato kom",
+        "example_english": "May I help you"
+      }
+    ]
+  },
+  {
+    "khowar": "khosha",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Like",
+        "example_khowar": "haya ta khosha",
+        "example_english": "Do you like it"
+      }
+    ]
+  },
+  {
+    "khowar": "Jam",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Good",
+        "example_khowar": "jam Bazar kiwali ?",
+        "example_english": "Which bazaar is good?"
+      }
+    ]
+  },
+  {
+    "khowar": "Ghali",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Vehicle",
+        "example_khowar": "melpot ki Ghale biran ?",
+        "example_english": "Which vehicle goes to melp ?"
+      }
+    ]
+  },
+  {
+    "khowar": "Gos",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Come",
+        "example_khowar": "tu kiawat Gos ?",
+        "example_english": "When will you come?"
+      }
+    ]
+  },
+  {
+    "khowar": "Hes",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "He",
+        "example_khowar": "Hes koi biran?",
+        "example_english": "Where does he go?"
+      }
+    ]
+  },
+  {
+    "khowar": "Hal",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "live",
+        "example_khowar": "tu kura Hal bosan",
+        "example_english": "Where do you live ?"
+      }
+    ]
+  },
+  {
+    "khowar": "Mashkesan",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Want",
+        "example_khowar": "to kiagh mashkesan ?",
+        "example_english": "What do you want?"
+      }
+    ]
+  },
+  {
+    "khowar": "qoxt",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Noise",
+        "example_khowar": "ka qoxt koyan?",
+        "example_english": "who is making that noise?"
+      }
+    ]
+  },
+  {
+    "khowar": "Shapik",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Brard",
+        "example_khowar": "tu kia qasma shapik pachesan?",
+        "example_english": "How do you bake the bread?"
+      }
+    ]
+  },
+  {
+    "khowar": "Petek",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Shawls",
+        "example_khowar": "hami Petek haya xagha tan sowuz bonian",
+        "example_english": "These Shawls are made locally"
+      }
+    ]
+  },
+  {
+    "khowar": "korum",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "function",
+        "example_khowar": "hardi leyo pump koriko kormo koyan",
+        "example_english": "the heart does the function of pumping of blood."
+      }
+    ]
+  },
+  {
+    "khowar": "Zapan",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "clothes",
+        "example_khowar": "hes ma zapan sahi no Nigi asor",
+        "example_english": "He did not clean my clothes well"
+      }
+    ]
+  },
+  {
+    "khowar": "Ache",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Again",
+        "example_khowar": "awa hami zapan ache nigeem",
+        "example_english": "I well clean them again"
+      }
+    ]
+  },
+  {
+    "khowar": "korum",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Job",
+        "example_khowar": "to jam korum korii asos",
+        "example_english": "You did a nice Job"
+      }
+    ]
+  },
+  {
+    "khowar": "awratan",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Women",
+        "example_khowar": "ta sum aowratana zap Shenia?",
+        "example_english": "Do you have clothes for women?"
+      }
+    ]
+  },
+  {
+    "khowar": "Gaz",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Meter",
+        "example_khowar": "Kandoria Gaz dosan?",
+        "example_english": "what is the price per meter for this material?"
+      }
+    ]
+  },
+  {
+    "khowar": "espa",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "our",
+        "example_khowar": "espa masjida nimex 1: 30 boyan",
+        "example_english": "In our mosque we pray at half past one"
+      }
+    ]
+  },
+  {
+    "khowar": "Sham",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Maghrib",
+        "example_khowar": "Shamo azano soth Baja renian",
+        "example_english": "The Maghrib call is nowadays at seven o'clock"
+      }
+    ]
+  },
+  {
+    "khowar": "Khanj",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "wall",
+        "example_khowar": "tu Khanjan  ushtuwen sowze asosa bokhten ?",
+        "example_english": "Did you build walls of bricks or stone?"
+      }
+    ]
+  },
+  {
+    "khowar": "bokht",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "stone",
+        "example_khowar": "awa Khanjan  bokhten  sowze asum",
+        "example_english": "I built walls of stones"
+      }
+    ]
+  },
+  {
+    "khowar": "kirayeen",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "rent",
+        "example_khowar": "dewa kqrayeen doman",
+        "example_english": "yes , I want to give it rent"
+      }
+    ]
+  },
+  {
+    "khowar": "Haya",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "House",
+        "example_khowar": "haya kos dur?",
+        "example_english": "To whom does this House belong?"
+      }
+    ]
+  },
+  {
+    "khowar": "Angote",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "guestroom",
+        "example_khowar": "haya Jo kamra wa Angote Menuwan bache sher",
+        "example_english": "There are two rooms  and a guestroom"
+      }
+    ]
+  },
+  {
+    "khowar": "Kura",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "find",
+        "example_khowar": "awa jam hotel kura lem?",
+        "example_english": "where can I find a good hotel?"
+      }
+    ]
+  },
+  {
+    "khowar": "kiani",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Happened",
+        "example_khowar": "tu Kiani how?",
+        "example_english": "what happened to you?"
+      }
+    ]
+  },
+  {
+    "khowar": "Lahaz",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "sick",
+        "example_khowar": "awa lahaz asom",
+        "example_english": "I'm sick"
+      }
+    ]
+  },
+  {
+    "khowar": "Koi",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "going",
+        "example_khowar": "tu koi bisan?",
+        "example_english": "where are you going?"
+      }
+    ]
+  },
+  {
+    "khowar": "Dudari",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Far",
+        "example_khowar": "shandur hamghar  kanduri dudari sher?",
+        "example_english": "How far is it to shandur pass?"
+      }
+    ]
+  },
+  {
+    "khowar": "Rah",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Guide",
+        "example_khowar": "mate Rah pasheko bachen e nafrio zarurat sher",
+        "example_english": "I need one person to guide me to the road."
+      }
+    ]
+  },
+  {
+    "khowar": "Sheli",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Beautiful",
+        "example_khowar": "pesa haya xagha bo shali",
+        "example_english": "Your area is very beautiful"
+      }
+    ]
+  },
+  {
+    "khowar": "axeli",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Children",
+        "example_khowar": "ta axeli kicha asuni?",
+        "example_english": "Are you children fine ?"
+      }
+    ]
+  },
+  {
+    "khowar": "Xena",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "bed",
+        "example_khowar": "Xena nishela",
+        "example_english": "sit on the bed"
+      }
+    ]
+  },
+  {
+    "khowar": "Poshaw",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "inquire",
+        "example_khowar": "ta poshow giti astam",
+        "example_english": "I came to inquire about your health"
+      }
+    ]
+  },
+  {
+    "khowar": "mat",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "to me / for me",
+        "example_khowar": "mat tukhfa anza",
+        "example_english": "send me a gift."
+      }
+    ]
+  },
+  {
+    "khowar": "zaruri",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "essential/ mandatory",
+        "example_khowar": "uogh jismo bachen bo zaruri",
+        "example_english": "water is essential for body"
+      }
+    ]
+  },
+  {
+    "khowar": "beri",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "outside",
+        "example_khowar": "beri bo ushak sher",
+        "example_english": "it is very cold outside"
+      }
+    ]
+  },
+  {
+    "khowar": "hanun",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "today",
+        "example_khowar": "Hanun basheer th no?",
+        "example_english": "will it rain today?"
+      }
+    ]
+  },
+  {
+    "khowar": "gan",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Windy",
+        "example_khowar": "hanun bo tez gan nisi sher",
+        "example_english": "Today it is very windy here"
+      }
+    ]
+  },
+  {
+    "khowar": "shoro",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Autumn",
+        "example_khowar": "shoro Biko phate roi koho binian",
+        "example_english": "In autumn som people go to down county"
+      }
+    ]
+  },
+  {
+    "khowar": "Yomoni",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Winter",
+        "example_khowar": "yomoni hai bo ushak boyan wa him de bo koyan",
+        "example_english": "In winter the weather gets very cold and there is lot of snow"
+      }
+    ]
+  },
+  {
+    "khowar": "ge la",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "well come",
+        "example_khowar": "ge la",
+        "example_english": "well come"
+      }
+    ]
+  },
+  {
+    "khowar": "pushur",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Meat",
+        "example_khowar": "pushur kos dukana lem?",
+        "example_english": "Where can I find meat?"
+      }
+    ]
+  },
+  {
+    "khowar": "Xebos",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "eat",
+        "example_khowar": "to kiagh xebos?",
+        "example_english": "What do you want to eat?"
+      }
+    ]
+  },
+  {
+    "khowar": "Choi",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Hungry",
+        "example_khowar": "hanon ma sakht Choi kori sher",
+        "example_english": "I am very hungry today"
+      }
+    ]
+  },
+  {
+    "khowar": "peyala",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "cup",
+        "example_khowar": "e peyala chai mate det",
+        "example_english": "I would like to have a cup of tea"
+      }
+    ]
+  },
+  {
+    "khowar": "khonger",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "sword",
+        "example_khowar": "khongero gani xang koni",
+        "example_english": "We will fight with swords"
+      }
+    ]
+  },
+  {
+    "khowar": "Chamcha",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "spoon",
+        "example_khowar": "mate e chamacha det",
+        "example_english": "Give me a spoon"
+      }
+    ]
+  },
+  {
+    "khowar": "Geleti",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Saucepan",
+        "example_khowar": "chiro geletio draven",
+        "example_english": "put the milk in the saucepan"
+      }
+    ]
+  },
+  {
+    "khowar": "pehech",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "Saucer",
+        "example_khowar": "chaio pehecha lakhe",
+        "example_english": "put the cup on saucer"
+      }
+    ]
+  },
+  {
+    "khowar": "achi",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "after",
+        "example_khowar": "schoolar achi dura bi kiagh kosan?",
+        "example_english": "what do you do at after school?"
+      }
+    ]
+  },
+  {
+    "khowar": "pheting",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "January",
+        "example_khowar": "haya pheting mas",
+        "example_english": "This is the month of January"
+      }
+    ]
+  },
+  {
+    "khowar": "aleyan",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "February",
+        "example_khowar": "haya Aleyan mas",
+        "example_english": "this is the month of February"
+      }
+    ]
+  },
+  {
+    "khowar": "Shadagh",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "March",
+        "example_khowar": "haya shadagh mas",
+        "example_english": "This is the month of March"
+      }
+    ]
+  },
+    {
+    "khowar": "kiagh",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "what",
+        "example_khowar": "haya kiagh",
+        "example_english": "what is this"
+      }
+    ]
+  },
+    {
+    "khowar": "korum",
+    "variants": [],
+    "meanings": [
+      {
+        "meaning_id": 1,
+        "english": "work",
+        "example_khowar": "ma laptop korum koyan",
+        "example_english": "my laptop is working"
+      }
+    ]
+  }
+
+
+
+
+  
+]
