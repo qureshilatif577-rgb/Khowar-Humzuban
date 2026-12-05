@@ -46,6 +46,104 @@ We developed and tested the vocabulary lookup and text translation first, then a
 | Audio processing | FFmpeg, SoundFile, SciPy |
 | Vocabulary and heritage storage | JSON |
 
+
+## Run locally
+
+### 1. Prerequisites
+
+- Python and pip
+- Node.js and npm
+- FFmpeg available on your system PATH (required for voice uploads)
+- A Google Gemini API key (required for chatbot and translation requests)
+
+### 2. Configure the backend
+
+From the repository root, create and activate a virtual environment:
+
+```bash
+python -m venv .venv
+```
+
+On Windows PowerShell:
+
+```powershell
+.venv\Scripts\Activate.ps1
+```
+
+On macOS or Linux:
+
+```bash
+source .venv/bin/activate
+```
+
+Install the pinned backend dependencies and create a root-level `.env` file:
+
+```bash
+pip install -r requirements-deployment.txt
+```
+
+Add the following variables to `.env`:
+
+```env
+GEMINI_API_KEY=your_gemini_api_key
+FRONTEND_ORIGINS=http://localhost:5173
+```
+
+Start the API from the repository root:
+
+```bash
+uvicorn main:app --reload
+```
+
+The API runs at `http://127.0.0.1:8000`; interactive API documentation is available at `http://127.0.0.1:8000/docs`.
+
+### 3. Configure the frontend
+
+Open a second terminal:
+
+```bash
+cd front-end
+npm install
+```
+
+Create `front-end/.env` and set the backend URL:
+
+```env
+VITE_API_URL=http://127.0.0.1:8000
+```
+
+Start the frontend:
+
+```bash
+npm run dev
+```
+
+Vite prints the local URL to open in your browser (normally `http://localhost:5173`).
+
+### 4. Useful frontend commands
+
+Run these from the `front-end` directory:
+
+```bash
+npm run build
+npm run lint
+npm run preview
+```
+
+Do not commit real API keys or private environment files. Keep secrets in local `.env` files.
+
+## API endpoints
+
+| Method | Endpoint | Purpose |
+|---|---|---|
+| GET | `/` | API health check |
+| POST | `/chat` | Ask the Khowar chatbot |
+| POST | `/translate` | Translate Khowar text into English |
+| POST | `/transcribe` | Transcribe an uploaded audio file |
+| GET | `/heritage` | Retrieve heritage archive entries |
+
+For request and response details, run the backend and visit `/docs`.
+
 ## Reviewing the demo
 
 Reviewers can ask a question in Roman Khowar, translate Khowar text into English, upload a short voice recording, and browse the heritage archive. Voice recordings can be up to **30 seconds and 10 MB**. After transcription, review and correct the Roman text before submitting it.
